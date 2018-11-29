@@ -152,7 +152,39 @@ title: transaction
     ```bash
     $ uc-cli createmultisigtx -s BLOCK -t 3 test 123456 34EHRzpwKmFno8zPi3YvXBgqwzZGbYhS3a MKow3n2psKMwLuzufxoJzPycTyEiUcFJSQ 333
     02000000027228f5e854b565c2abc0c76d03be2b35aee4e6ee1d5df31bf586944b7a0230dc000000009300483045022100e483f215974cd4033887e48bb1a8db7dc5d7ed189078a8a1769efa643f7b8ea202205f4c803a979c910fcc23acfffebe0c7cb6c3e5354b8eaa0b5ba52159cdeda5ba014c47522102f611da5c3c78472855aad6af94b6e56521999f3884bc25165720349556b823062103d54aa74f5832252992cc61ce62bc91e66f2715720cb15256d1bf132fef1f777852aeffffffff1fef544624891be0b3b7e3374a6ebeba3b989b8609f1812e2333d1ffb756e7cc0000000092004730440220243819f923a1d2bea11c2da729a746886ab1d6deef980d8effc64e2acd472b580220042ff9c7e7df3c6911f0e52283b053b00452acb8be4bfc90aed9a98f24f83783014c47522102f611da5c3c78472855aad6af94b6e56521999f3884bc25165720349556b823062103d54aa74f5832252992cc61ce62bc91e66f2715720cb15256d1bf132fef1f777852aeffffffff0300000000000000001976a91482a46ca6e0ac21a3b41eff496a57a902ec47654788ac0100000002000000020000001a414c4943453230313830353138543131313730392e41535345544d010000000000003ec642480000000017a9141bda177776546d2766bcfac2fc7a87cae746de1e870100000000000000000000000000000017a9141bda177776546d2766bcfac2fc7a87cae746de1e870100000002000000020000001a414c4943453230313830353138543131313730392e41535345549b0200000000000000000000
-    ```
+   ```
+   ***
+
+* ### `createmultisigaddress`
+    create multi-signed address
+    * Parameters (optional)
+    1. `-d` or `[--description]` multisig record description.
+    2. `-k` or `[--publickey]` cosigner public key used for multisig
+    3. `-m` or `[--signaturenum]` Account multisig signature number.
+    4. `-n` or `[--publickeynum]` Account multisig public key number.
+    5. `-s` or `[--selfpublickey]` the public key belongs to this account.
+    * Parameters (positional)
+    1. `ACCOUNTNAME` Account name.
+    2. `ACCOUNTAUTH` Account password/authorization.
+    * Example
+    ```sh
+    $ uc-cli createmultisigaddress -m 2 -n 2 -s 0386e78227d2e2a80e5d99a727a48b67501ea87223634544a38ae1c1720e59167d -k 020633c5cc2314f8a464c888ca4c98c4eac69cb468ec2e904decb8a5973bc17d84 yang 123456
+   {
+	"address" : "38fZvvVpYCKjtq3i7m1rsYffSQDBK97ktZ",
+	"description" : "",
+	"index" : 1,
+	"m" : 2,
+	"multisig_script" : "2 [ 020633c5cc2314f8a464c888ca4c98c4eac69cb468ec2e904decb8a5973bc17d84 ]  [ 0386e78227d2e2a80e5d99a727a48b67501ea87223634544a38ae1c1720e59167d ] 2 checkmultisig",
+	"n" : 2,
+	"public_keys" : 
+	[
+		"020633c5cc2314f8a464c888ca4c98c4eac69cb468ec2e904decb8a5973bc17d84",
+		"0386e78227d2e2a80e5d99a727a48b67501ea87223634544a38ae1c1720e59167d"
+	],
+	"self_publickey" : "0386e78227d2e2a80e5d99a727a48b67501ea87223634544a38ae1c1720e59167d"
+   }
+
+  ```
 ***
 
 * ### `showmultisigaddress`
