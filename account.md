@@ -12,18 +12,6 @@ title: account
     * Parameters (positional)
     1. `ACCOUNTNAME` Account name.
     2. `ACCOUNTAUTH` Account password/authorization.
-    ```js
-    params:[
-        "ACCOUNTNAME", 
-        "ACCOUNTAUTH"
-    ]
-     ```
-    * Returns
-    `Object` - 
-    1. "addresses" - addresses of the account
-    2. `mnemonic` - the mnemonic word of your account, please keep it in your mind!
-    3. "name" - the account name you just created
-
     * Example
     ```sh
     $ uc-cli createaccount tony4 123456
