@@ -37,7 +37,7 @@ title: account
     
     * Example
     ```sh
-    $ ./bin/uc-cli checkaccountinfo tony4 123456
+    $ uc-cli checkaccountinfo tony4 123456 roof
     {
     	"address_count" : 1,
     	"mnemonic" : "replace loud gym claim final general emotion leisure kingdom solid essence wedding walnut old surge sell bachelor brother adult creek wine unfold arrow roof",
