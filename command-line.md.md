@@ -1,8 +1,0 @@
-Welcome to the uchain-fullnode wiki! You can start using UChain with the document below. (command only now, api detail document will be available soon.)
-1. [account](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/account)
-2. [block and transaction](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/block-and-transaction)
-3. [mining](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/mine)
-4. [raw and muti signed transaction](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/raw-and-muti-signed-transaction)
-5. [system](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/system)
-6. [token](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/token)
-7. [ucn](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/ucn)
