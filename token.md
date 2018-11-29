@@ -264,7 +264,7 @@ title: token
     ```
 
   ***
-* ### `showaccounttoken`
+* ### `showaddresstoken`
     show address token.  
     * Parameters (optional)
     1. `-c` or `[--cert]`  If specified, then only get related cert. Default is not specified.
