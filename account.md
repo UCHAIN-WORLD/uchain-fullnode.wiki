@@ -26,7 +26,7 @@ title: account
 
     * Example
     ```sh
-    $ ./bin/uc-cli createaccount tony4 123456
+    $ uc-cli createaccount tony4 123456
     {
     	"addresses" : 
     	[
@@ -46,21 +46,17 @@ title: account
     1. "ACCOUNTNAME" Account name.
     2. "ACCOUNTAUTH" Account password/authorization.
     3. "LASTWORD"  The last word of your mnemonic words. 
-
-    * Returns
-    `Object` - 
-    1. "addresses" - addresses of the account
-    2. `mnemonic` - the mnemonic word of your account, please keep it in your mind!
-    3. "name" - the account name you just created
-
+    
     * Example
-    ./bin/uc-cli checkaccountinfo tony4 123456
+    ```sh
+    $ ./bin/uc-cli checkaccountinfo tony4 123456
     {
     	"address_count" : 1,
     	"mnemonic" : "replace loud gym claim final general emotion leisure kingdom solid essence wedding walnut old surge sell bachelor brother adult creek wine unfold arrow roof",
     	"name" : "tony4"
     }
-
+    ```
+***
 * ### `deleteaccount`
     deleteaccount
     * Parameters (positional)
