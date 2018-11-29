@@ -120,7 +120,7 @@ title: transaction
 
     * Example
     ```sh
-    $ uc-cli checkpublickey test 123456
+    $ uc-cli checkpublickey test 123456 MLTxV5JAu5sFhQmJYNRmPuu31CkNWrF5rj
     {
             "address" : "MLTxV5JAu5sFhQmJYNRmPuu31CkNWrF5rj",
             "public_key" : "031c7ac7f12a05ea4952289801fa52142aa421f11efe8ab7090fb823562156a321"
