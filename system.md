@@ -54,12 +54,12 @@ title: system
     success
     ```
 ***
-* ### `showpeerinfo`
+* ### `showpeers`
     list peers already added
 
     * Example
     ```sh
-    $ uc-cli showpeerinfo
+    $ uc-cli showpeers
     [
     	"192.168.16.243:51457",
     	"192.168.16.243:5682"
