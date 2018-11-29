@@ -1,5 +1,5 @@
 ## UChain Menu
-*### command line
+* ### command line
 * [account](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/account)
 * [block and transaction](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/block-and-transaction)
 * [mining](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/mine)
