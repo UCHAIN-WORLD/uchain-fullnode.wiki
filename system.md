@@ -5,7 +5,6 @@ title: system
 ## Command list
 ***
 
-***
 
 * ### `shutdown`
     stop ucd.
