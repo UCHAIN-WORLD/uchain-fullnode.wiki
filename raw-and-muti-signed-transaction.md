@@ -5,11 +5,11 @@ title: transaction
 * ### `createrawtx`
     createrawtx
     * Parameters (positional)
-    1. `-d` or `[--deposit]`       Deposits support [7, 30, 90, 182, 365] days. defaluts to 7 days
+    1. `-d` or `[--deposit]`       Deposits support [10, 45, 120, 240, 540] days. defaluts to 7 days
     2. `-f` or `[--fee]`           Transaction fee. defaults to 10000 UCN bits
     3. `-h` or `[--help]`          Get a description and instructions for this command.
     4. `-i` or `[--message]`       Message/Information attached to this transaction
-    5. `-m` or `[--mychange]`      Mychange to this address, includes ucn and asset change
+    5. `-c` or `[--change]`        change to this address, includes ucn and asset change
     6. `-n` or `[--symbol]`        asset name, not specify this option for ucn tx
     7. `-r` or `[--receivers]`     Send to [address:amount]. amount is asset number if sybol option specified
     8. `-s` or `[--senders]`       Send from addresses
@@ -187,7 +187,7 @@ title: transaction
   ```
 ***
 
-* ### `showmultisigaddress`
+* ### `showmultisigaddresses`
     Check multi-signed address.
     * Parameters (positional)
     1. `ACCOUNTNAME` Account name.
@@ -195,7 +195,7 @@ title: transaction
 
     * Example
     ```sh
-    $ uc-cli showmultisigaddress test 123456
+    $ uc-cli showmultisigaddresses test 123456
     [
     	{
     		"address" : "38fZvvVpYCKjtq3i7m1rsYffSQDBK97ktZ",
