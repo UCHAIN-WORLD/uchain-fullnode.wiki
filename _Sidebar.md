@@ -1,4 +1,8 @@
 ## UChain Menu
+* ### home
+  * [home](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/Home)
+* ### testnet
+  * [testnet](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/testnet)
 * ### command line
   * [account](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/account)
   * [block and transaction](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/block-and-transaction)
