@@ -67,15 +67,16 @@ address:UNfrtAxhJRi83PjTPjV3yNPKnjLYR22Bhx
 duty:pay the Miners ucn when receive the token BLOCK.
 ifAllowUserToPlay:YES
 ```
-3.Miner
+3.Miner（https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/guidminer）
 ```
 address:UNfrtAxhJRi83PjTPjV3yNPKnjLYR22Bhx,UNfrtAxhJRi83PjTPjV3yNPKnjLYR22Bhx,
         UNfrtAxhJRi83PjTPjV3yNPKnjLYR22Bhx
-duty:mine and get BLOCK token.send BLOCK token to Reward Pool to get ucn.
-     Ask users to get vote.Guide of to be a Miner: 
-     https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/guidminer
+duty:follow the link above to be a miner.
+     mine and get BLOCK token.send BLOCK token to Reward Pool to get ucn.
+     Ask users to get vote.
 ifAllowUserToPlay:YES
 ```
+
 4.User
 ```
 address:UNKNOWN
