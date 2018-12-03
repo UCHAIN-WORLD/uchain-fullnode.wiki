@@ -43,6 +43,7 @@ Guide the usage to Test for example:
 ./uc-cli createaccount testexample 123456
 ```
 ![image](https://raw.githubusercontent.com/wiki/yangguanglu/pics/createaccounttest.jpg)
+All the command lines of UChain is https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/commands.
 
 Before you start our intresting functional testing, you should create your account and that's the example.Please keep the mnemonic word in your mind. Then you can give your address to us on the telegram and we can give you ucn bits to test.
 
@@ -51,6 +52,32 @@ https://github.com/UCHAIN-WORLD/uchain-fullnode/issues/new
 
 ![image](https://raw.githubusercontent.com/wiki/yangguanglu/pics/submitissue.jpg)
 
+### Step 5: Play the roles.
+
+1.Foundation Chairman
+```
+address:UNfrtAxhJRi83PjTPjV3yNPKnjLYR22Bhx
+duty:send ucn to all the users.lock 40% ucn for a year.send ucn to Reward Pool every month due to the Interest of the locked ucn.
+ifAllowUserToPlay:NO
+```
+2.Reward Pool
+```
+address:UNfrtAxhJRi83PjTPjV3yNPKnjLYR22Bhx
+duty:pay the Miners ucn when receive the token BLOCK.
+ifAllowUserToPlay:YES
+```
+3.Miner
+```
+address:UNfrtAxhJRi83PjTPjV3yNPKnjLYR22Bhx,UNfrtAxhJRi83PjTPjV3yNPKnjLYR22Bhx,UNfrtAxhJRi83PjTPjV3yNPKnjLYR22Bhx
+duty:mine and get BLOCK token.send BLOCK token to Reward Pool to get ucn.Ask users to get vote.Guide of to be a Miner: https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/guidminer
+ifAllowUserToPlay:YES
+```
+4.User
+```
+address:UNKNOWN
+duty:create your own account and send one address of yours to Foundation Chairman to get ucn .Use the ucn to do test and send ucn to each other.Vote for miners.
+ifAllowUserToPlay:YES
+```
 
 ##  Useful Links
 * Command lines of UChain: https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/commands
