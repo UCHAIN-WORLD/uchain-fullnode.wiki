@@ -67,13 +67,14 @@ address:UNfrtAxhJRi83PjTPjV3yNPKnjLYR22Bhx
 duty:pay the Miners ucn when receive the token BLOCK.
 ifAllowUserToPlay:YES
 ```
-3.Miner（https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/guidminer）
+3.Miner
 ```
 address:UNfrtAxhJRi83PjTPjV3yNPKnjLYR22Bhx,UNfrtAxhJRi83PjTPjV3yNPKnjLYR22Bhx,
         UNfrtAxhJRi83PjTPjV3yNPKnjLYR22Bhx
-duty:follow the link above to be a miner.
+duty:Ask users to get vote.
+     get 10000 vote and connect manager of telegram to be a miner.
      mine and get BLOCK token.send BLOCK token to Reward Pool to get ucn.
-     Ask users to get vote.
+     
 ifAllowUserToPlay:YES
 ```
 
