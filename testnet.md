@@ -57,7 +57,8 @@ https://github.com/UCHAIN-WORLD/uchain-fullnode/issues/new
 1.Foundation Chairman
 ```
 address:UNfrtAxhJRi83PjTPjV3yNPKnjLYR22Bhx
-duty:send ucn to all the users.lock 40% ucn for a year.send ucn to Reward Pool every month due to the Interest of the locked ucn.
+duty:send ucn to all the users.lock 40% ucn for a year.send ucn to Reward Pool
+     every month due to the Interest of the locked ucn.
 ifAllowUserToPlay:NO
 ```
 2.Reward Pool
@@ -68,14 +69,19 @@ ifAllowUserToPlay:YES
 ```
 3.Miner
 ```
-address:UNfrtAxhJRi83PjTPjV3yNPKnjLYR22Bhx,UNfrtAxhJRi83PjTPjV3yNPKnjLYR22Bhx,UNfrtAxhJRi83PjTPjV3yNPKnjLYR22Bhx
-duty:mine and get BLOCK token.send BLOCK token to Reward Pool to get ucn.Ask users to get vote.Guide of to be a Miner: https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/guidminer
+address:UNfrtAxhJRi83PjTPjV3yNPKnjLYR22Bhx,UNfrtAxhJRi83PjTPjV3yNPKnjLYR22Bhx,
+        UNfrtAxhJRi83PjTPjV3yNPKnjLYR22Bhx
+duty:mine and get BLOCK token.send BLOCK token to Reward Pool to get ucn.
+     Ask users to get vote.Guide of to be a Miner: 
+     https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/guidminer
 ifAllowUserToPlay:YES
 ```
 4.User
 ```
 address:UNKNOWN
-duty:create your own account and send one address of yours to Foundation Chairman to get ucn .Use the ucn to do test and send ucn to each other.Vote for miners.
+duty:create your own account and send one address of yours to 
+     Foundation Chairman to get ucn .
+     Use the ucn to do test and send ucn to each other.Vote for miners.
 ifAllowUserToPlay:YES
 ```
 
