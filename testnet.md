@@ -8,7 +8,7 @@ First download the UChain zipped file from [resource](https://github.com/UCHAIN-
 
 Second unzip the file to get ucd and uc-cli. 
 ```linux:
-$ tar zxvf UChain-linux.tar.gz 
+$ tar -zxvf UChain-linux.tar.gz 
 ```
 or(for mac)
 ```mac:
