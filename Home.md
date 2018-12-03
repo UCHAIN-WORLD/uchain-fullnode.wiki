@@ -29,5 +29,5 @@ chmod 777 uc-cli
 Before you can start our intresting functional testing, you should create you account, that's simple, just type uc-cli ${your account name} ${your account password} in your command line and keep th mnemonic word in your mind. You can now give you address to us and we can give you ucn bits or mining privilege.
 
 ##  Useful Links
-* For the development of UChain:github: https://github.com/uchain-world
-* Command lines of UChain:github: https://github.com/uchain-world
+* For the development of UChain: https://github.com/uchain-world
+* Command lines of UChain: https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/commands
