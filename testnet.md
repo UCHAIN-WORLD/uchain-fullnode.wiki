@@ -63,18 +63,17 @@ ifAllowUserToPlay:NO
 ```
 2.Reward Pool
 ```
-address:UNfrtAxhJRi83PjTPjV3yNPKnjLYR22Bhx
+address:USa9SKiMHZ3TRcodvJi6oGVgS65iy47Hh4
 duty:pay the Miners ucn when receive the token BLOCK.
 ifAllowUserToPlay:YES
 ```
 3.Miner
 ```
-address:UNfrtAxhJRi83PjTPjV3yNPKnjLYR22Bhx,UNfrtAxhJRi83PjTPjV3yNPKnjLYR22Bhx,
-        UNfrtAxhJRi83PjTPjV3yNPKnjLYR22Bhx
-duty:ask users to get vote.
+address:UcuW7wVu198Nuzok8eeMDUNEZQoGqQRRz5,URaJN6xB2vmFGQcXDkLkrDjaSxu9qJN4Zr,
+        UeBhVsr28ovcBS5DjxqXtHa3ueCP6o2FQi
+duty:Ask users to get vote.
      get 10000 vote and connect manager of telegram to be a miner.
      mine and get BLOCK token.send BLOCK token to Reward Pool to get ucn.
-     
 ifAllowUserToPlay:YES
 ```
 
