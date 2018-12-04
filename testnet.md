@@ -1,4 +1,4 @@
-# UChain Testnet
+# UChain Testnet UIP0.2
 
 ## How to Join UChain Testnet
 
@@ -71,7 +71,7 @@ ifAllowUserToPlay:YES
 ```
 address:UNfrtAxhJRi83PjTPjV3yNPKnjLYR22Bhx,UNfrtAxhJRi83PjTPjV3yNPKnjLYR22Bhx,
         UNfrtAxhJRi83PjTPjV3yNPKnjLYR22Bhx
-duty:Ask users to get vote.
+duty:ask users to get vote.
      get 10000 vote and connect manager of telegram to be a miner.
      mine and get BLOCK token.send BLOCK token to Reward Pool to get ucn.
      
