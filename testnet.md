@@ -65,7 +65,7 @@ ifAllowUserToPlay:NO
 ```
 address:USa9SKiMHZ3TRcodvJi6oGVgS65iy47Hh4
 duty:pay the Miners ucn when receive the token BLOCK.
-ifAllowUserToPlay:YES
+ifAllowUserToPlay:NO
 ```
 3.Miner
 ```
