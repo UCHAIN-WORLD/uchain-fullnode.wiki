@@ -87,7 +87,7 @@ ifAllowUserToPlay:YES
 ```
 
 ##  Warning
-when you finish test,we recommend you to delete the UChain folder in case that you cannot use the real mainnet in the future.Also this costs a big storage.
+When you finish test,we recommend you to delete the UChain folder in case that you cannot use the real mainnet in the future.Also this costs a big storage.
 ```
  Windows   : del %HOMEPATH%\AppData\Roaming\UChain
  Apple OSX : rm -r ~/Library/Application\ Support/UChain
