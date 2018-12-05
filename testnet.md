@@ -86,6 +86,14 @@ duty:create your own account and send one address of yours to
 ifAllowUserToPlay:YES
 ```
 
+##  Warning
+when you finish test,we recommend you to delete the UChain folder in case that you cannot use the real mainnet in the future.Also this costs a big storage.
+```
+ Windows   : del %HOMEPATH%\AppData\Roaming\UChain
+ Apple OSX : rm -r ~/Library/Application\ Support/UChain
+ Linux/Uinx: rm -r ~/.UChain
+```
+
 ##  Useful Links
 * Command lines of UChain: https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/commands
 * For development of UChain: https://github.com/uchain-world
