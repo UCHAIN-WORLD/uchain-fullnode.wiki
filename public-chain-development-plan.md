@@ -43,8 +43,8 @@ Microservices: To be determined.
 
 ## Summari
 
-| Pre-work | Basic research and development | Consensus development | Account model |Sub-chain development | Smart Contract| Late work |
-| ------------- |:-------------:| -----:| -----:|-----:|-----:|-----:|-----:|-----:|
+| | Pre-work | Basic research and development | Consensus development | Account model |Sub-chain development | Smart Contract| Late work
+| ------------- |:-------------:| -----:| -----:|-----:|-----:|-----:|-----:|
 |Goals| make sure of the plan| Reconstructing mature projects|Enhance tps and stability and safety|Digital identity implementation| Implement subchain function| implementation of dapp|Development of api and sdk|
 |Duration| 5 | 12 | 18|12| 23|18|15|
 | Milestone| Project pan of development | Complete the origin version|Finish the consensus version |Finish digital identity version| Finish sub-chain version| Finish Smart contract version| Formal version complete|
