@@ -13,7 +13,7 @@ From the strength of the function module, some demand points of the eight functi
 
 |Wallet | Transaction| Block| Network | API| Smart Contract | Microservice| SDK|
 | ------------- |:-------------:| -----:|------------- |:-------------:| -----:|:-------------:| -----:|
-| Encryption algorithm upgrade | Digital identity publishing verification and authorization | dpos produce block | Network dependent library upgrade | Implement the Restful specification | Virtual machine implementation (temporary wren) | ICE SDK microservices, etc.| Automatic code generation based on protocol files|
+| Encryption algorithm upgrade | Digital identity publishing verification and authorization | UPOS produce block | Network dependent library upgrade | Implement the Restful specification | Virtual machine implementation (temporary wren) | ICE SDK microservices, etc.| Automatic code generation based on protocol files|
 | Mnemonic and address personalization | The release of tokens, the issuance model and trading ease, and the transfer of ownership. Special handling of two special tokenvote and block (block rewards) | Voting election model | PBFT implementation, election of super nodes | Digital identity api, token api| Built-in essential services for the main chain (temporarily only supports a few of the most common smart contracts, such as asset swaps to support ico and decentralized exchanges) | ICE grid implementation | Multilingual support for C++, python, java, node, etc. |
 | Digital identity release and transfer | Gas rules and implementation | | Implementation of dentifier (sub-sub-chain network and main chain separation) | Research exchange needs| The sub-chain implements the complete smart contract | ICE Glacier2 And ICE Storm's implementation | multi-platform surport , such as IOS, Android, Mac, Linux, Windows, embedded systems)|
 |Anti-collision and retrieve private key mechanism| Avoid double-spent |Anti-selfish mining| Prevent junk ip node attacks | Must be whitelisted| Anti-congestion, anti-sweeping coins | service hash in blockchain | implement of SSL|
@@ -43,7 +43,7 @@ Implement a preliminary test version and complete it by the end of November. Acc
 
 || | Wallet | Transaction | Block |Network |API |
 | ------------- |:-------------:| -----:| -----:|-----:|-----:|-----:|
-|<td  rowspan=2>Consensus version (plan 18 working days, 72 person days) development cycle (10.24 to 11.16 with overtime) </td>|| The release of tokens, the issuance of models and the payment Easy, as well as ownership transfer. (15 person days) | DPOS produces block.(15 person days) | Implementation of PBFT. (15 person days)|Implement the Restful specification already ordered (10 person days)|
+|<td  rowspan=2>Consensus version (plan 18 working days, 72 person days) development cycle (10.24 to 11.16 with overtime) </td>|| The release of tokens, the issuance of models and the payment Easy, as well as ownership transfer. (15 person days) | UPOS produces block.(15 person days) | Implementation of PBFT. (15 person days)|Implement the Restful specification already ordered (10 person days)|
 | | | Special handling of two special token votes and blocks (10 person days) |Implementation of deposit.(5 person days) ||
 ||Test cycle (11.19 to 11.21)|1 person day |2 person days|2 person days|2 person days|2 person days|
 
