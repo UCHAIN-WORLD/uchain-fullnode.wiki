@@ -11,6 +11,6 @@ https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/commands
 ## How to Join UChain Testnet
 https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/testnet
 ## UChain Articles
-https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/article
+https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/articles
 
 
