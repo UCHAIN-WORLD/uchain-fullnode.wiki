@@ -5,7 +5,7 @@ Uchain Interview
 Let's get started with a quick overview of what your project is for the people watching.
 *******
  1. **Why does the sharing economy need to be moved to the blockchain, what advantages 		     does your project have over the traditional sharing economy?**
- traditional sharing economy is more expensive.they take too much from producers.for example uber takes 20% to 40% from the payment of the drivers. So is airbnb.all the traditional sharing economy companies do the same thing because they has an advantage of normal user data and communication. this is not necessary and can be solved by blockchain. In blockchain operate cost is not so huge as traditional sharing economy and any user of the network has an equal position and any one has all the information of the trades.you may think this is not safe.but actually blockchain is more safe than any other traditional .You can not change anything so anything is true.we use crypto ways to let other know what you should know and what you should not.There is a crypto math Algorithm called zero knowledge proof can solve this. In summary I think it is more cheap and more safe.
+ Traditional sharing economy is more expensive.they take too much from producers.for example uber takes 20% to 40% from the payment of the drivers. So is airbnb.all the traditional sharing economy companies do the same thing because they has an advantage of normal user data and communication. this is not necessary and can be solved by blockchain. In blockchain operate cost is not so huge as traditional sharing economy and any user of the network has an equal position and any one has all the information of the trades.you may think this is not safe.but actually blockchain is more safe than any other traditional .You can not change anything so anything is true.we use crypto ways to let other know what you should know and what you should not.There is a crypto math Algorithm called zero knowledge proof can solve this. In summary I think it is more cheap and more safe.
  2. **I ask this because you guys actually have a preexisting company that lead up to this called Ubicycle which is a bike sharing app that's located in 5 different countries. And I was curious, how Ubicycle evolved into Uchain?**
  As I know, Ubicycle will use the digital Identify called UID to implement user registration and user credit. Ubicycle also will implement a new way of mining. As you know bitcoin mining is a big waste of electricity?maybe a riding of bicycle is a more useful way
  3. **Explain Uchain's relationship with UB Group holding**
@@ -49,7 +49,7 @@ testing.Every one of the core developer works more than 50 hours a week.I think 
  the weaknesses is the invest evironment of blockchain.I don't think it is as well as it is in year of 2017.
 
 ---------
-Well that's all I have for questions for you, is there anything else you'd like to add?
+**Well that's all I have for questions for you, is there anything else you'd like to add?**
 I want to talk to the investors.Believe in us and we will pay your patience.
 
 
