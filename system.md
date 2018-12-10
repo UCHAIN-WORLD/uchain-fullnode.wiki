@@ -28,6 +28,7 @@ title: system
     {
     	"database_version" : "0.0.2",
     	"height" : 63516,
+        "identifier" : 1234567891,
     	"is_mining" : false,
     	"miner-count" : 2,
     	"peers" : 2,

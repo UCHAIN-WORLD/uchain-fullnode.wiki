@@ -72,7 +72,7 @@ The development of the test network version 1.0 is completed. There are 7 workin
 
   
 
-| | Micro-service | SDK |
+| <td  rowspan=1>| Micro-service | SDK |
 | ------------- |:-------------:| -----:|
 |<td  rowspan=4 >Sub-chain version (plan 23 working days, 92People day);Development cycle (12.19 to the next year 1.14 include overtime)</td>| Implement of ICE SDK Micro-service, etc.(10 person days)| Automatic code generation based on protocol files. (10 person days)|
 ||Implementation of ICE grid的.(10 person days)| Multilingual support for C++, python, java, node, etc.) (10 person days)
