@@ -26,6 +26,8 @@ chmod 777 uc-cli
 ```
 ![image](https://raw.githubusercontent.com/wiki/yangguanglu/pics/ucdrun.jpg)
 
+Please wait minutes until the block height synchronize to the highest.We estimate that the height may be 4000000 when you start to test.
+
 ### Step 3: Start testing
 Open a new terminal and use uc-cli to test.
 
