@@ -95,7 +95,6 @@ When you finish test,we recommend you to delete the UChain folder in case that y
  Apple OSX : rm -r ~/Library/Application\ Support/UChain
  Linux/Uinx: rm -r ~/.UChain
 ```
-Or if you have uc.conf in the UChain folder,change the identifier UIP0.2 from 'identifier = 1234567891' to 'identifier = $mainnet_id' .
 
 ##  Useful Links
 * Command lines of UChain: https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/commands
