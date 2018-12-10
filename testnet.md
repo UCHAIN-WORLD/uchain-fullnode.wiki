@@ -26,8 +26,6 @@ chmod 777 uc-cli
 ```
 ![image](https://raw.githubusercontent.com/wiki/yangguanglu/pics/ucdrun.jpg)
 
-Please wait minutes until the block height synchronize to the highest.We estimate that the height may be 400000 when you start to test.
-
 ### Step 3: Start testing
 Open a new terminal and use uc-cli to test.
 
@@ -48,6 +46,7 @@ Guide the usage to Test for example:
 All the command lines of UChain is https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/commands.
 
 Before you start our intresting functional testing, you should create your account and that's the example.Please keep the mnemonic word in your mind. Then you can give your address to us on the telegram and we can give you ucn bits to test.
+If you want to receive ucn,please wait minutes until the block height synchronize to the highest.We estimate that the height may be 400000 when you can receive the ucn we send to you.
 
 ### Step 4: Submit bug when you find one.
 https://github.com/UCHAIN-WORLD/uchain-fullnode/issues/new
