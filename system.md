@@ -24,12 +24,12 @@ title: system
      {
      'Content-Type': 'application/json' 
      },
-      body: { jsonrpc: '3.0',
-        method: 'shutdown',
-        params: [ 'test', '123456' ],
-        id: 7 
-      },
-        json: true 
+     body: { jsonrpc: '3.0',
+       method: 'shutdown',
+       params: [ 'test', '123456' ],
+       id: 7 
+     },
+     json: true 
    };
  ```
 ***
