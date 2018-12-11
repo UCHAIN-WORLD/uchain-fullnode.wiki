@@ -16,22 +16,6 @@ title: system
    $ uc-cli shutdown tony4 456789
     sending SIGTERM to ucd.
     ```
-    *JS Parameter
-    ```js
-    { method: 'POST',
-     url: 'http://127.0.0.1:8707/rpc/v3',
-     headers: 
-     {
-     'Content-Type': 'application/json' 
-     },
-     body: { jsonrpc: '3.0',
-       method: 'shutdown',
-       params: [ 'test', '123456' ],
-       id: 7 
-     },
-     json: true 
-   };
- ```
 ***
 * ### `showinfo`
     display infomation of the blockchain.
