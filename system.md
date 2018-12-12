@@ -51,7 +51,7 @@ title: system
     3. `ADMINAUTH`  admin password/authorization. 
     * Example
     ```sh
-    uc-cli addpeer 192.168.16.157
+    uc-cli addpeer 192.168.16.157 5682
     success
     ```
 ***
