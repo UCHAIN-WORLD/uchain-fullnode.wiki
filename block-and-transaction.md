@@ -20,7 +20,7 @@ title: block
 ***
 * ### `showblock`
     Get sepcified block header from wallet.
-    * Parameters (optional)
+    * Parameters (named)
     1. `json`    use json format or not, default is true, that is '--json=true'
     2. `tx_json` use json format or not for txs, default is true, that is '--tx_json=true'
     * Parameters (positional)
@@ -86,7 +86,7 @@ title: block
 * ### `showblockheader`
     get best blockheader
     alias as **fetch-header/getbestblockhash/getbestblockheader**
-    * Parameters (optional)
+    * Parameters (named)
     1.  `-s [--hash]`          The Base16 block hash.
     2.  `-t [--height]`        The block height.
 
@@ -126,7 +126,7 @@ title: block
     ***
 * ### `showmemorypool`
     Returns all transactions in memory pool.
-    * Parameters (optional)
+    * Parameters (named)
     1. `-j` or `[--json]` Json format or Raw format, default is Json(true).
     * Parameters (positional)
     1. `ADMINNAME` Administrator required.(administrator_required is true).
@@ -241,7 +241,7 @@ title: block
 
 * ### `showtxs`
     List transactions details of this account.
-    * Parameters (optional)
+    * Parameters (named)
     1. `-a` or `[--address]` Address.
     2. `-e` or `[--height]` Get tx according height. eg: -e start-height:end-height will return tx between [start-height, end-height)
     3. `-i` or `[--index]` Page index.
