@@ -2,7 +2,7 @@ title: ucn
 ---
 * ### `sendto`
     send ucn to a targert uid/address.
-    * Parameters (optional)
+    * Parameters (named)
     1. `-c` or `[--change]` Change to this uid/address,should be yours. 
     1. `-f` or `[--fee]` The fee of tx. default_value 10000 ucn bits
     2. `-m` or `[--memo]` The memo to descript transaction
@@ -63,7 +63,7 @@ title: ucn
 
 * ### `sendtomulti`
     send ucn to multi target addresses, must specify mychange address.
-    * Parameters (optional)
+    * Parameters (named)
     1. `-f` or `[--fee]` The fee of tx. default_value 10000 ucn bits
     2. `-c` or `[--change]` Change to this address/uid, should be yours.
     3. `-r` or `[--receivers]` Send to [address:amount]
@@ -134,7 +134,7 @@ title: ucn
 
 ***
 * ### `sendfrom`
-    send ucn from a specified uid/address of this account to target uid/address, mychange goes to from_uid/address.    * Parameters (optional)
+    send ucn from a specified uid/address of this account to target uid/address, mychange goes to from_uid/address.    * Parameters (named)
     1. `-f` or `[--fee]` The fee of tx. default_value 10000 ucn bits
     2. `-m` or `[--memo]` The memo to descript transaction
     3. `-c` or `[--change]` Change to this uid/address,should be yours. 
@@ -196,7 +196,7 @@ title: ucn
 
 * ### `deposit`
     Deposit some ucn, then get reward for frozen some ucn.
-    * Parameters (optional)
+    * Parameters (named)
     1. `-a` or `[--address]` The deposit target address.
     2. `-d` or `[--deposit]` Deposits support [10, 45, 120, 240, 540] days. defaluts to 10 days
     3. `-f` or `[--fee]` The fee of tx. default_value 10000 UCN bits
@@ -260,7 +260,7 @@ title: ucn
 * ### `showbalances`
     List all balance details of each address of this account. defaults show
 non-zero unspent address.  
-    * Parameters (optional)
+    * Parameters (named)
     1. `-n` or `[--nozero]` List non-zero upsent records.
     2. `-d` or `[--deposited]` list deposited UCNs, default is false.              
     3. `-g` or `[--greater_equal]` Greater than UCN bits.                              
