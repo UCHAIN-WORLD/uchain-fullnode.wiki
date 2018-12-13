@@ -131,7 +131,7 @@ title: transaction
     
     * ### `createmultisigtx`
     createmultisigtx
-    * Parameters (optional)
+    * Parameters (named)
     1. `-f` or `[--fee]` The fee of tx. default_value 10000 ucn bits.
     2. `-s` or `[--symbol]` token name, not specify this option for UCN tx
     3. `-t` or `[--type]`   Transaction type, defaults to 0. 0 -- transfer ucn, 3 -- transfer token
@@ -157,7 +157,7 @@ title: transaction
 
 * ### `createmultisigaddress`
     create multi-signed address
-    * Parameters (optional)
+    * Parameters (named)
     1. `-d` or `[--description]` multisig record description.
     2. `-k` or `[--publickey]` cosigner public key used for multisig
     3. `-m` or `[--signaturenum]` Account multisig signature number.
@@ -248,7 +248,7 @@ title: transaction
 
 * ### `signmultisigtx`
     signmultisigtx
-    * Parameters (optional)
+    * Parameters (named)
     1. `-b` or `[--broadcast]` Broadcast the tx if it is fullly signed, disabled by default.
     2. `-s` or `[--selfpublickey]` The private key of this public key will be used to sign.
     * Parameters (positional)
