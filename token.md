@@ -388,7 +388,7 @@ title: token
     2. `FROM_` The address to deposit some ucn for 48h. 
     * Example
     ```sh
-    $ uc-cli vote  yang  123456 UiyoSgUnCbfSFVKcufwMZALVMURmiEfswq UbkBgDeQHHJyGBuT7txepqCiJbpJ3JSYZD:10000 USa9SKiMHZ3TRcodvJi6oGVgS65iy47Hh4:40000
+    $ uc-cli vote  yang  123456 UiyoSgUnCbfSFVKcufwMZALVMURmiEfswq -r UbkBgDeQHHJyGBuT7txepqCiJbpJ3JSYZD:10000 -r USa9SKiMHZ3TRcodvJi6oGVgS65iy47Hh4:40000
     {
     	"hash" : "b5b02e50e8b444b4c7b23abd5868fa18124277d4c5c48db545d03dbe4930e5a6",
     	"inputs" : 
