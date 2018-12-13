@@ -43,7 +43,7 @@ title: system
     ***
 * ### `addpeer`
     This command is used to add/remove p2p node.
-    * Parameters (optional)
+    * Parameters (named)
     1. `-o` or `[--operation]` The operation `add`/`ban` to the target node address. default: `add`.
     * Parameters (positional)
     1. `NODEADDRESS` The target node address, e.g: 10.10.10.1:5251.
