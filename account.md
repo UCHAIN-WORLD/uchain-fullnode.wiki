@@ -7,7 +7,7 @@ title: account
 
 * ### `createaccount`
     Generate a new account from this wallet.
-    * Parameters (optional)
+    * Parameters (named)
     1. `-l` or `[--language]` Options are 'en', 'es', 'ja', 'zh_Hans', 'zh_Hant' and 'any', defaults to 'en'.
     * Parameters (positional)
     1. `ACCOUNTNAME` Account name.
@@ -63,7 +63,7 @@ title: account
 ***
 * ### `importaccount`
     importaccount using mnemonic word
-    * Parameters (optional)
+    * Parameters (named)
     1. `-i` or `[--hd_index]` Teh HD index for the account.
     2. `-l` or `[--language]` The language identifier of the dictionary of the mnemonic. Options are 'en', 'es', 'ja', 'zh_Hans', 'zh_Hant' and 'any', defaults to 'any'.
     3. `-n` or `[--accountname]` Account name.
@@ -88,7 +88,7 @@ title: account
 
 * ### `changepass`
     change password of your specified account
-    * Parameters (optional)
+    * Parameters (named)
     1. `-p` or `[--password]` New password/authorization.
     * Parameters (positional)
     1. `ACCOUNTNAME` Account name.
@@ -105,7 +105,7 @@ title: account
 ***
 * ### `addaddress`
     Generate new address for this account.
-    * Parameters (optional)
+    * Parameters (named)
     1. `-n` or `[--number]` The address count.
     * Parameters (positional)
     1. `ACCOUNTNAME` Account name.
@@ -152,7 +152,7 @@ title: account
 
 * ### `exportkeyfile`
     export account as file
-    * Parameters (optional)
+    * Parameters (named)
     1. `-d` or `[--data]` If specified, the keyfile content will be append to the report, rather than to local file     specified by DESTINATION.
     * Parameters (positional)
     1. `ACCOUNTNAME` Account name.
