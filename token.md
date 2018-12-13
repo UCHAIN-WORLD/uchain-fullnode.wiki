@@ -3,7 +3,7 @@ title: token
 ***
 * ### `sendtokento`
     send token to someone.
-    * Parameters (optional)
+    * Parameters (named)
     1. `-c` or `[--change]` Change to this uid/address.
     2. `-f` or `[--fee]` Transaction fee. defaults to 10000 UCN bits.              
     3. `-i` or `[--memo]` Attached memo for this transaction.                         
@@ -90,7 +90,7 @@ title: token
     ***
 * ### `sendtokenfrom`
     send token to someone from specific address.
-    * Parameters (optional)
+    * Parameters (named)
     1. `-c` or `[--change]` Change to this uid/address.
     2. `-f` or `[--fee]` Transaction fee. defaults to 10000 UCN bits.              
     3. `-i` or `[--memo]` Attached memo for this transaction.                         
@@ -177,7 +177,7 @@ title: token
     ***
 * ### `showtokens`
     list tokens details. 
-    * Parameters (optional)
+    * Parameters (named)
     1. `-c` or `[--cert]`  If specified, then only get related cert. Default is not specified.
     * Parameters (positional)
     1. `ACCOUNTNAME` Account name.
@@ -202,7 +202,7 @@ title: token
     ***
 * ### `showtoken`
     Show existed tokens details from UC blockchain.  
-    * Parameters (optional)
+    * Parameters (named)
     1. `-c` or `[--cert]`  If specified, then only get related cert. Default is not specified.
     * Parameters (positional)
     1. `SYMBOL` Asset symbol. If not specified, will show whole network token symbols.
@@ -226,7 +226,7 @@ title: token
         ***
 * ### `showaccounttoken`
     show account token.  
-    * Parameters (optional)
+    * Parameters (named)
     1. `-c` or `[--cert]`  If specified, then only get related cert. Default is not specified.
     2. `-d` or `[--deposited]` If specified, then only get deposited tokens. Default is not specified. 
     * Parameters (positional)
@@ -266,7 +266,7 @@ title: token
   ***
 * ### `showaddresstoken`
     show address token.  
-    * Parameters (optional)
+    * Parameters (named)
     1. `-c` or `[--cert]`  If specified, then only get related cert. Default is not specified.
     2. `-d` or `[--deposited]` If specified, then only get deposited tokens. Default is not specified. 
     3. `-s` or `[--symbol]` Asset symbol. 
@@ -294,7 +294,7 @@ title: token
       ***
 * ### `destroy`
     destroy token to blackhole address 1111111111111111111114oLvT2.  
-    * Parameters (optional)
+    * Parameters (named)
     1. `-c` or `[--cert]`  If specified, then only get related cert. Default is not specified.
     2. `-m` or `[--card]` If specified, then only destroy related card. Default is not specified. 
     * Parameters (positional)
@@ -379,7 +379,7 @@ title: token
       ***
 * ### `vote`
     vote to a miner's addresss, then lock some ucn for about 48h.1 ucn can get 20 votes.  
-    * Parameters (optional)
+    * Parameters (named)
     1. `-f` or `[--fee]`  Transaction fee. defaults to 10000 UCN bits.
     2. `-r` or `[--receivers]` vote to [uid/address:ucn_bits]. 
     * Parameters (positional)
