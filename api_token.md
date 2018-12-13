@@ -25,7 +25,7 @@ title: token
 			    ]
 		    },  
 				 json: true   
-				};
+		};
      ```
 	 * Response
     ```json
