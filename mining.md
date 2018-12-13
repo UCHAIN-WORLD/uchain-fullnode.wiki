@@ -6,7 +6,7 @@ title: mine
 ***
 * ### `startmining`
     start solo mining.
-    * Parameters (optional)
+    * Parameters (named)
     1. `-n or `[--number]` The number of mining blocks, useful for testing. Defaults to 0, means no limit.
     * Parameters (positional)
     1. `ACCOUNTNAME` Account name.
