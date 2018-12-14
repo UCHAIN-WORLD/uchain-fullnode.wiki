@@ -18,11 +18,13 @@ title: account api
 		    'Content-Type': 'application/json'   
 		   },  
 		   body: 
-		   { 
-		     jsonrpc: '3.0',  
-		     method: 'createaccount',  
-		     params: ["test", "123456"],  
-		     id: 7   
+		    
+		    { 
+                       "jsonrpc": "3.0",  
+                       "method": "createaccount",  
+                       "params": ["test", "123456"]
+    
+      
 		   },  
 		   json: true   
 		};
