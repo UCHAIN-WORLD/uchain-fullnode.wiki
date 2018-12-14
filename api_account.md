@@ -215,10 +215,10 @@ title: account api
 		   },  
 		   body: 
 		   { 
-		     “jsonrpc”: '3.0',  
+		     "jsonrpc": "3.0",  
 		     "method":"validateaddress",
-				"params":["Ud9wuztAThNroNnTRR7TFR8AiEMbWcJM48"],
-		      ”id“: 7   
+		     "params":["Ud9wuztAThNroNnTRR7TFR8AiEMbWcJM48"],
+		      "id": 7   
 		   },  
 		   json: true   
 		};
@@ -253,10 +253,10 @@ title: account api
 		   },  
 		   body: 
 		   { 
-		     “jsonrpc”: '3.0',  
+		     "jsonrpc": "3.0",  
 		     "method":"showaddresses",
-				"params":["test1", "456789"],
-		      ”id“: 7   
+		     "params":["test1", "456789"],
+		      "id": 7   
 		   },  
 		   json: true   
 		};
@@ -289,10 +289,10 @@ title: account api
 		   },  
 		   body: 
 		   { 
-		     “jsonrpc”: '3.0',  
+		     "jsonrpc": "3.0",  
 		     "method":"exportkeyfile",
-				"params":["test1", "456789", "roof","D:\\tmp\\"],
-		      ”id“: 7   
+		     "params":["test1", "456789", "roof","D:\\tmp\\"],
+		      "id": 7   
 		   },  
 		   json: true   
 		};
@@ -323,10 +323,10 @@ title: account api
 		   },  
 		   body: 
 		   { 
-		     “jsonrpc”: '3.0',  
+		     "jsonrpc": "3.0",  
 		     "method":"importkeyfile",
-				"params":["test1", "456789", "D:\\tmp\\uc_keystore_test1.json"],
-		      ”id“: 7   
+		      "params":["test1", "456789", "D:\\tmp\\uc_keystore_test1.json"],
+		      "id": 7   
 		   },  
 		   json: true   
 		};
