@@ -100,10 +100,10 @@ title: account api
 		   },  
 		   body: 
 		   { 
-		     “jsonrpc”: '3.0',  
+		     "jsonrpc": "3.0",  
 		     "method":"deleteaccount",
-			    "params":["test", "123456", "mistake"],
-		      ”id“: 7   
+	             "params":["test", "123456", "mistake"],
+		      "id": 7   
 		   },  
 		   json: true   
 		};
