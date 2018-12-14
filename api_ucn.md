@@ -353,15 +353,15 @@ non-zero unspent address.
 		    'Content-Type': 'application/json'   
 		   },  
 		   body: 
-		   { 
-		     “jsonrpc”: '3.0',  
-		     "method":"showbalances",
-			    "params":[
-		        "yang",
-		        "123456"
-		    ],
-		      ”id“: 7   
-		   },  
+		     { 
+                     "jsonrpc": "3.0",  
+                     "method":"showbalances",
+   	              "params":[
+                      "yang",
+                    "123456"
+                    ],
+                   "id": 7   
+                   },
 		   json: true   
 		};
      ```
