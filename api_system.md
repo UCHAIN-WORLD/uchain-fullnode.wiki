@@ -22,8 +22,8 @@ title: system api
 	   { 
 	     "jsonrpc": "3.0",  
 	     "method": "shutdown",  
-	     "params": [ "test", "123456"],  
-	     "id": 7   
+	    "params": [ "test", "123456"],  
+	     "id": 7    
 	   },  
 	   json: true   
 	};
@@ -130,10 +130,11 @@ title: system api
 		   },  
 		   body: 
 		   { 
-		     jsonrpc: '3.0',  
-		     method: 'showpees',  
-		     params: ["192.168.16.169", "5682"],  
-		     id: 4   
+		           { 
+                           "jsonrpc": "3.0",  
+                           "method": "showpeers"
+                           " params": ["192.168.16.169", "5682"],  
+		           "id": 4   
 		   },  
 		   json: true   
 		};
