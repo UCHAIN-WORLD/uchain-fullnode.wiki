@@ -17,16 +17,16 @@ title: mining api
 		    'Content-Type': 'application/json'   
 		   },  
 		   body: 
-		   { 
-		     “jsonrpc”: '3.0',  
-		    "method":"startmining",
-		    "params":[
-		    	"snake02",
-		    	"123456",
-		        "UcuW7wVu198Nuzok8eeMDUNEZQoGqQRRz5"
-		    ],
-		      ”id“: 7   
-		   },  
+		     { 
+                       "jsonrpc": "3.0",  
+                       "method":"startmining",
+                       "params":[
+                 	"snake02",
+          	       "123456",
+                      "UcuW7wVu198Nuzok8eeMDUNEZQoGqQRRz5"
+                     ],
+                  "id": 7   
+                   },  
 		   json: true   
 		};
      ```
