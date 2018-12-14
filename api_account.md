@@ -22,8 +22,8 @@ title: account api
 		    { 
                        "jsonrpc": "3.0",  
                        "method": "createaccount",  
-                       "params": ["test", "123456"]
-    
+                       "params": ["test", "123456"],
+                       "id":7
       
 		   },  
 		   json: true   
