@@ -178,11 +178,10 @@ title: account api
 		   },  
 		   body: 
 		   { 
-		     “jsonrpc”: '3.0',  
+		     "jsonrpc": "3.0",  
 		     "method":"changepass",
-		     "params":["test1","123456",
-						{"password":"456789"}],
-		      ”id“: 7   
+		     "params":["test1","123456",{"password":"456789"}],
+		      "id": 7   
 		   },  
 		   json: true   
 		};
