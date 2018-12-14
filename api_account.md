@@ -136,11 +136,10 @@ title: account api
 		   },  
 		   body: 
 		   { 
-		     “jsonrpc”: '3.0',  
+		     "jsonrpc": "3.0",  
 		     "method":"importaccount",
-				"params":["replace loud gym claim final general emotion leisure kingdom solid essence wedding walnut old surge sell bachelor brother adult creek wine unfold arrow roof ",
-					{"accountname":"test1","password":"123456"}],
-		      ”id“: 7   
+		     "params":["replace loud gym claim final general emotion leisure kingdom solid essence wedding walnut old surge sell bachelor brother adult creek wine unfold arrow roof ",{"accountname":"test1","password":"123456"}],
+		      "id": 7   
 		   },  
 		   json: true   
 		};
