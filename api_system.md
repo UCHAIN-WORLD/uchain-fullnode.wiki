@@ -54,12 +54,12 @@ title: system api
 	    'Content-Type': 'application/json'   
 	   },  
 	   body: 
-	   { 
-	     jsonrpc: '3.0',  
-	     method: 'showinfo',  
-	     params: [ 'test', '123456' ],  
-	     id: 7   
-	   },  
+	 { 
+          "jsonrpc":"3.0",  
+          "method":"showinfo",  
+          "params":[ "test", "123456" ],  
+           "id":7   
+          },
 	   json: true   
 	};
      ```
