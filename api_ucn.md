@@ -89,22 +89,22 @@ title: ucn api
 		    'Content-Type': 'application/json'   
 		   },  
 		   body: 
-		   { 
-		      "jsonrpc”: '3.0',  
-		      "method":"sendtomulti",
-			     "params":[
-			        "yang",
-			        "123456",
-			        {
-			            "receivers":[
-			                "UVgjjVHYn9XF72dXW2mdYEFWHA1qNziyNb:10000",
-			                "UP1zcxKcE4YahLNyz1PznwHmtVUqGaXvZS:10000"
-			            ],
-             "change": "UXFQvGKWh8GzEtV1RNw2Vo1abnynPy58u1"
-        }
-    ]
-		      ”id“: 7   
-		   },  
+	      { 
+                "jsonrpc": "3.0",  
+                "method":"sendtomulti",
+   	         "params":[
+   	              "yang",
+   	              "123456",
+   	        {
+   	            "receivers":[
+   	                "UVgjjVHYn9XF72dXW2mdYEFWHA1qNziyNb:10000",
+   	                "UP1zcxKcE4YahLNyz1PznwHmtVUqGaXvZS:10000"
+   	            ],
+        "change": "UXFQvGKWh8GzEtV1RNw2Vo1abnynPy58u1"
+   }
+],
+         "id": 7   
+      } 
 		   json: true   
 		};
      ```
