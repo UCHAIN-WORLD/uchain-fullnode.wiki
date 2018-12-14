@@ -134,7 +134,7 @@ title: system api
                            "jsonrpc": "3.0",  
                            "method": "showpeers"
                            " params": ["192.168.16.169", "5682"],  
-		           "id": 4   
+		            "id": 4   
 		   },  
 		   json: true   
 		};
