@@ -20,10 +20,10 @@ title: system api
 	   },  
 	   body: 
 	   { 
-	     jsonrpc: '3.0',  
-	     method: 'shutdown',  
-	     params: [ 'test', '123456' ],  
-	     id: 7   
+	     "jsonrpc": "3.0",  
+	     "method": "shutdown",  
+	     "params": [ "test", "123456"],  
+	     "id": 7   
 	   },  
 	   json: true   
 	};
