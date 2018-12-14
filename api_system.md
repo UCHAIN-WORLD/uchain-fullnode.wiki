@@ -97,12 +97,12 @@ title: system api
 		    'Content-Type': 'application/json'   
 		   },  
 		   body: 
-		   { 
-		     jsonrpc: '3.0',  
-		     method: 'addpeer',  
-		     params: ["192.168.16.169", "5682"],  
-		     id: 7   
-		   },  
+		     { 
+                      "jsonrpc": "3.0",  
+                       "method": "addpeer",  
+                       "params": ["192.168.16.169", "5682"],  
+                       "id": 7   
+                       },  
 		   json: true   
 		};
      ```
