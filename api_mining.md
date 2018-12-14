@@ -52,14 +52,14 @@ title: mining api
 		   },  
 		   body: 
 		   { 
-		     "jsonrpc”: '3.0',  
-			    "method":"stopmining",
-			    "params":[
-		    	"snake02",
-		    	"123456"
-		    ],
-		      ”id“: 7   
-		   },  
+                     "jsonrpc": "3.0",  
+   	             "method":"stopmining",
+   	             "params":[
+                    "snake02",
+          	  "123456"
+                  ],
+                 "id": 7   
+                   } 
 		   json: true   
 		};
      ```
