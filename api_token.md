@@ -481,16 +481,16 @@ title: token
 		    'Content-Type': 'application/json'   
 		   },  
 		   body: 
-		   { 
-		      ”id“: 7   ,
-		     “jsonrpc”: '3.0',  
+			   { 
+		      "id": 7   ,
+		     "jsonrpc": 3.0,  
 		     "method":"vote",
 			    "params":[
 			    	"yang",
 			    	"123456",
 			    	"UiyoSgUnCbfSFVKcufwMZALVMURmiEfswq",
 			    	{
-			    	"receivers":["UbkBgDeQHHJyGBuT7txepqCiJbpJ3JSYZD:10000","USa9SKiMHZ3TRcodvJi6oGVgS65iy47Hh4:40000"]
+			    	"receivers":["UbkBgDeQHHJyGBuT7txepqCiJbpJ3JSYZD:1","USa9SKiMHZ3TRcodvJi6oGVgS65iy47Hh4:1"]
 			    	}
 			    ]
 		   },  
