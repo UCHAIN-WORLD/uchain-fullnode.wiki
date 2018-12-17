@@ -1,4 +1,5 @@
 
+
 title: token
 ---
 ***
@@ -17,11 +18,14 @@ title: token
 		   { 
 			  "id":7,
 		     “jsonrpc”: '3.0',  
-			    "method":"showtxs",
+			    "method":"sendtokento",
 			    "params":[
-			    	"snake02",
+			    	"yang",
 			    	"123456",
-			    	{"height":"456769:456770"}
+			    	"USa9SKiMHZ3TRcodvJi6oGVgS65iy47Hh4",
+			    	"BLOCK",
+			    	100
+			    	
 			    ]
 		    },  
 				 json: true   
