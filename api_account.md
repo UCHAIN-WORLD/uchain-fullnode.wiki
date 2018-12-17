@@ -1,4 +1,3 @@
-
 title: account api
 ---
 
@@ -33,7 +32,7 @@ title: account api
     ```json
 	{
 	"id" : 7,
-	"jsonrpc" : "2.0",
+	"jsonrpc" : "3.0",
 	"result" : 
 	{
 		"addresses" : 
@@ -75,7 +74,7 @@ title: account api
     ```json
 	{
 	"id" : 7,
-	"jsonrpc" : "2.0",
+	"jsonrpc" : "3.0",
 	"result" : 
 	{
 		"address_count" : 1,
@@ -112,7 +111,7 @@ title: account api
     ```json
 	{
 	"id" : 7,
-	"jsonrpc" : "2.0",
+	"jsonrpc" : "3.0",
 	"result" : 
 	{
 		"name" : "test",
@@ -148,7 +147,7 @@ title: account api
     ```json
 	{
 	"id" : 7,
-	"jsonrpc" : "2.0",
+	"jsonrpc" : "3.0",
 	"result" : 
 	{
 		"addresses" : 
@@ -190,7 +189,7 @@ title: account api
     ```json
 	{
 	"id" : 7,
-	"jsonrpc" : "2.0",
+	"jsonrpc" : "3.0",
 	"result" : 
 	{
 		"name" : "test1",
@@ -227,7 +226,7 @@ title: account api
     ```json
 	{
 	"id" : 7,
-	"jsonrpc" : "2.0",
+	"jsonrpc" : "3.0",
 	"result" : 
 	{
 		"address_type" : "p2kh(main-net)",
@@ -265,7 +264,7 @@ title: account api
     ```json
 	{
 	"id" : 7,
-	"jsonrpc" : "2.0",
+	"jsonrpc" : "3.0",
 	"result" : 
 	[
 		"UVgjjVHYn9XF72dXW2mdYEFWHA1qNziyNb"
@@ -301,7 +300,7 @@ title: account api
     ```json
 	{
 	"id" : 7,
-	"jsonrpc" : "2.0",
+	"jsonrpc" : "3.0",
 	"result" : "D:\\tmp\\uc_keystore_test1.json"
 	}
 
@@ -335,7 +334,7 @@ title: account api
     ```json
 	{
 	"id" : 7,
-	"jsonrpc" : "2.0",
+	"jsonrpc" : "3.0",
 	"result" : 
 	{
 		"addresses" : 
