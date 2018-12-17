@@ -301,14 +301,14 @@ title: block
 		    'Content-Type': 'application/json'   
 		   },  
 		   body: 
-		   { 
-		     “jsonrpc”: '3.0',  
-		    "method":"showtx",
-		    "params":[
-		    	"4489704f9d9b814a4f36ffe2bc75ac7e7618ff023176bea96068523a23d1e1fe"
-		    ],
-		      ”id“: 7   
-		   },  
+		    { 
+        "jsonrpc": "3.0",  
+       "method":"showtx",
+       "params":[
+       	"4489704f9d9b814a4f36ffe2bc75ac7e7618ff023176bea96068523a23d1e1fe"
+       ],
+         "id": 7   
+      },  
 		   json: true   
 		};
      ```
@@ -370,16 +370,16 @@ title: block
 		    'Content-Type': 'application/json'   
 		   },  
 		   body: 
-		   { 
-		     “jsonrpc”: '3.0',  
-		    "method":"showtxs",
-		    "params":[
-		    	"snake02",
-		    	"123456",
-		    	{"height":"456769:456770"}
-		    ],
-		      ”id“: 7   
-		   },  
+	     { 
+        "jsonrpc": "3.0",  
+       "method":"showtxs",
+       "params":[
+       	"snake02",
+       	"123456",
+       	{"height":"456769:456770"}
+       ],
+         "id": 7   
+      },  
 		   json: true   
 		};
      ```
