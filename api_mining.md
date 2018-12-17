@@ -1,4 +1,3 @@
-
 title: mining api
 ---
 
@@ -34,7 +33,7 @@ title: mining api
     ```json
 	{
 	"id" : 7,
-	"jsonrpc" : "2.0",
+	"jsonrpc" : "3.0",
 	"result" : "solo mining started at UcuW7wVu198Nuzok8eeMDUNEZQoGqQRRz5"
 	}
 ``
@@ -67,7 +66,7 @@ title: mining api
     ```json
 	{
 	"id" : 7,
-	"jsonrpc" : "2.0",
+	"jsonrpc" : "3.0",
 	"result" : "signal STOP sent."
 	}
 
@@ -100,7 +99,7 @@ title: mining api
     ```json
 	{
 	"id" : 7,
-	"jsonrpc" : "2.0",
+	"jsonrpc" : "3.0",
 	"result" : 
 	[
 		"UcuW7wVu198Nuzok8eeMDUNEZQoGqQRRz5",
