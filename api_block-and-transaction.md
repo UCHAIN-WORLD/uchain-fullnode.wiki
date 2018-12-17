@@ -1,4 +1,3 @@
-
 title: block
 ---
 
@@ -28,7 +27,7 @@ title: block
     ```json
 	{
 	"id" : 7,
-	"jsonrpc" : "2.0",
+	"jsonrpc" : "3.0",
 	"result" : 456270
 	}
 
@@ -59,7 +58,7 @@ title: block
     ```json
 	{
 	"id" : 7,
-	"jsonrpc" : "2.0",
+	"jsonrpc" : "3.0",
 	"result" : 
 	{
 		"hash" : "61c5cacf8e3ca8dbbf18c9e779b20f6d531154270b0270d8e9647f541f8a5685",
@@ -139,7 +138,7 @@ title: block
     ```json
 	{
 	"id" : 7,
-	"jsonrpc" : "2.0",
+	"jsonrpc" : "3.0",
 	"result" : 
 	{
 		"hash" : "61c5cacf8e3ca8dbbf18c9e779b20f6d531154270b0270d8e9647f541f8a5685",
@@ -186,7 +185,7 @@ title: block
     ```json
 	{
 	"id" : 7,
-	"jsonrpc" : "2.0",
+	"jsonrpc" : "3.0",
 	"result" : 
 	{
 		"hash" : "61c5cacf8e3ca8dbbf18c9e779b20f6d531154270b0270d8e9647f541f8a5685",
@@ -232,7 +231,7 @@ title: block
     ```json
 	{
 	"id" : 7,
-	"jsonrpc" : "2.0",
+	"jsonrpc" : "3.0",
 	"result" : 
 	[
 		{
@@ -316,7 +315,7 @@ title: block
     ```json
 	{
 	"id" : 7,
-	"jsonrpc" : "2.0",
+	"jsonrpc" : "3.0",
 	"result" : 
 	{
 		"hash" : "4489704f9d9b814a4f36ffe2bc75ac7e7618ff023176bea96068523a23d1e1fe",
@@ -387,7 +386,7 @@ title: block
     ```json
 	{
 	"id" : 7,
-	"jsonrpc" : "2.0",
+	"jsonrpc" : "3.0",
 	"result" : 
 	{
 		"current_page" : 1,
