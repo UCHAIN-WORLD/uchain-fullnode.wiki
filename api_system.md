@@ -1,4 +1,3 @@
-
 title: system api
 ---
 
@@ -33,7 +32,7 @@ title: system api
     ```json
 	{
 	"id" : 7,
-	"jsonrpc" : "2.0",
+	"jsonrpc" : "3.0",
 	"result" : "sending SIGTERM to ucd."
 	}
 
@@ -67,7 +66,7 @@ title: system api
     ```json
 	   {
 		"id" : 7,
-		"jsonrpc" : "2.0",
+		"jsonrpc" : "3.0",
 		"result" : 
 		{
 			"database_version" : "0.0.2",
@@ -110,7 +109,7 @@ title: system api
     ```json
 	{
 		"id" : 7,
-		"jsonrpc" : "2.0",
+		"jsonrpc" : "3.0",
 		"result" : "success"
 	}
 
@@ -143,7 +142,7 @@ title: system api
     ```json
 	{
 	"id" : 4,
-	"jsonrpc" : "2.0",
+	"jsonrpc" : "3.0",
 	"result" : 
 	[
 		"192.168.16.211:5682",
