@@ -89,10 +89,10 @@ title: mining api
 		   },  
 		   body: 
 		   { 
-		     "jsonrpc”: '3.0',  
-			    "method":"showminers",
-		      ”id“: 7   
-		   },  
+                   "jsonrpc": "3.0",  
+   	           "method":"showminers",
+                   "id": 7   
+                    },  
 		   json: true   
 		};
      ```
