@@ -221,15 +221,15 @@ title: token
 		    'Content-Type': 'application/json'   
 		   },  
 		   body: 
-		   { 
-		      ”id“: 7   ,
-		     “jsonrpc”: '3.0',  
-		    "method":"showtokens",
-		    "params":[
-		    	"snake02",
-		    	"123456"
-		    ]
-		   },  
+		    { 
+         "id": 7   ,
+        "jsonrpc": 3.0,  
+       "method":"showtokens",
+       "params":[
+       	"snake02",
+       	"123456"
+       ]
+      },  
 		   json: true   
 		};
      ```
@@ -279,8 +279,8 @@ title: token
 		   },  
 		   body: 
 		   { 
-		      ”id“: 7   ,
-		     “jsonrpc”: '3.0',  
+		      "id": 7   ,
+		     "jsonrpc": 3.0,  
 			    "method":"showtoken",
 			    "params":[
 			    	"BLOCK"
@@ -325,9 +325,9 @@ title: token
 		    'Content-Type': 'application/json'   
 		   },  
 		   body: 
-		   { 
-		      ”id“: 7   ,
-		     “jsonrpc”: '3.0',  
+			   { 
+		      "id": 7   ,
+		     "jsonrpc": 3.0,  
 			    "method":"showaccounttoken",
 			    "params":[
 			    	"snake02",
@@ -385,8 +385,8 @@ title: token
 		   },  
 		   body: 
 		   { 
-		      ”id“: 7   ,
-		     “jsonrpc”: '3.0',  
+		      "id": 7   ,
+		     "jsonrpc": 3.0,  
 			    "method":"showaddresstoken",
 			    "params":[
 			    	"UcuW7wVu198Nuzok8eeMDUNEZQoGqQRRz5"
