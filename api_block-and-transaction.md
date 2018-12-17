@@ -46,12 +46,12 @@ title: block
 		    'Content-Type': 'application/json'   
 		   },  
 		   body: 
-		   { 
-		     “jsonrpc”: '3.0',  
-		     "method":"showblock",
-			    "params":["99"]",
-		      ”id“: 7   
-		   },  
+		     { 
+                       "jsonrpc": "3.0",  
+                       "method":"showblock",
+   	               "params":["99"],
+                       "id": 7   
+                      },  
 		   json: true   
 		};
      ```
