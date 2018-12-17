@@ -169,16 +169,16 @@ title: block
 		    'Content-Type': 'application/json'   
 		   },  
 		   body: 
-		   { 
-		     “jsonrpc”: '3.0',  
-		    "method":"showheaderext",
-		    "params":[
-		    	"yang",
-		    	"123456",
-		    	"99"
-		    ],
-		      ”id“: 7   
-		   },  
+		    { 
+        "jsonrpc": "3.0",  
+       "method":"showheaderext",
+       "params":[
+       	"yang",
+       	"123456",
+       	"99"
+       ],
+         "id": 7   
+      },  
 		   json: true   
 		};
      ```
