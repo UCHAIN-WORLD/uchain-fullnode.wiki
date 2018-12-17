@@ -442,97 +442,31 @@ title: token
 		    'Content-Type': 'application/json'   
 		   },  
 		   body: 
-		   { 
-		      ”id“: 7   ,
-		     “jsonrpc”: '3.0',  
-			    "method":"destroy",
-			    "params":[
-			    	"snake02",
-			    	"123456",
-			    	"BLOCK",
-			    	"10"
-			    ]
-		   },  
+		      { 
+         "id": 7   ,
+        "jsonrpc": 3.0,  
+   	    "method":"destroy",
+   	    "params":[
+   	    	"snake02",
+   	    	"123456",
+   	    	"BLOCK",
+   	    	"10"
+   	    ]
+      },  
 		   json: true   
 		};
      ```
 	 * Response
-    ```json
+  {
+	"error" : 
 	{
+		"code" : 5012,
+		"message" : "Cannot send 'BLOCK' token in this way.Please use sendtokenfrom command."
+	},
 	"id" : 7,
-	"jsonrpc" : "2.0",
-	"result" : 
-    {
-    	"hash" : "dbb975bee40b42aa742fb1c06f30dab8fdbb1c1188a60306bf65c21fb0fd79eb",
-    	"inputs" : 
-    	[
-    		{
-    			"address" : "UiyoSgUnCbfSFVKcufwMZALVMURmiEfswq",
-    			"previous_output" : 
-    			{
-    				"hash" : "131ce891d567498451d5b7446584f8813c1c907f9e531a85845d7a2d1893330d",
-    				"index" : 0
-    			},
-    			"script" : "[ 30450221008861cdb0cdd734e13796355f84e4bb85b329bd1aadaf4d1ef48473431a90fb0102203e05c8bb4e2ecaf09516c34ebe0efc9fd997e6aebe80a6aee4067af61129999801 ] [ 03bec77692da62f861065c04d09de5b217c14be033453a9235a1c67853cccf3ea9 ]",
-    			"sequence" : 4294967295
-    		},
-    		{
-    			"address" : "UiyoSgUnCbfSFVKcufwMZALVMURmiEfswq",
-    			"previous_output" : 
-    			{
-    				"hash" : "2a8e2a4132f2519da3d6bb26a3833c2f6f081b5ddb18247c781d585b821b90a8",
-    				"index" : 1
-    			},
-    			"script" : "[ 304402203d6a07eb628b2aabeb317580aecd1b2d67718664af47e12080fc21f88df30b4002200999755460aff18ab35028b13b4ecbfa87557b781d2e62bc606f983e5abd168801 ] [ 03bec77692da62f861065c04d09de5b217c14be033453a9235a1c67853cccf3ea9 ]",
-    			"sequence" : 4294967295
-    		}
-    	],
-    	"lock_time" : "0",
-    	"outputs" : 
-    	[
-    		{
-    			"address" : "1111111111111111111114oLvT2",
-    			"asset" : 
-    			{
-    				"from_uid" : "",
-    				"quantity" : 10,
-    				"symbol" : "BLOCK",
-    				"to_uid" : "BLACKHOLE",
-    				"type" : "token-transfer"
-    			},
-    			"index" : 0,
-    			"locked_height_range" : 0,
-    			"script" : "return",
-    			"value" : 0
-    		},
-    		{
-    			"address" : "UiyoSgUnCbfSFVKcufwMZALVMURmiEfswq",
-    			"asset" : 
-    			{
-    				"type" : "ucn"
-    			},
-    			"index" : 1,
-    			"locked_height_range" : 0,
-    			"script" : "dup hash160 [ e65032659d90b0c770f649a385949001f6a4ddfd ] equalverify checksig",
-    			"value" : 81999979998919990
-    		},
-    		{
-    			"address" : "UiyoSgUnCbfSFVKcufwMZALVMURmiEfswq",
-    			"asset" : 
-    			{
-    				"quantity" : 7490,
-    				"symbol" : "BLOCK",
-    				"type" : "token-transfer"
-    			},
-    			"index" : 2,
-    			"locked_height_range" : 0,
-    			"script" : "dup hash160 [ e65032659d90b0c770f649a385949001f6a4ddfd ] equalverify checksig",
-    			"value" : 0
-    		}
-    	],
-    	"version" : "4"
-    }
-    }
+	"jsonrpc" : "2.0"
+}
+
     ```
      ***
 * ### `vote`
