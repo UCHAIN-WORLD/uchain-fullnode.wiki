@@ -433,16 +433,16 @@ title: transaction api
 		    'Content-Type': 'application/json'   
 		   },  
 		   body: 
-		   { 
-		      ”id“: 7   ,
-		     “jsonrpc”: '3.0',  
-		     "method":"deletemultisigaddress",
-			    "params":[
-			    	"test1",
-			    	"456789",
-			    	"38fZvvVpYCKjtq3i7m1rsYffSQDBK97ktZ"
-			    ]
-		   },  
+		       { 
+         "id": 7   ,
+       "jsonrpc": 3.0,  
+        "method":"deletemultisigaddress",
+   	    "params":[
+   	    	"test1",
+   	    	"456789",
+   	    	"38fZvvVpYCKjtq3i7m1rsYffSQDBK97ktZ"
+   	    ]
+      },  
 		   json: true   
 		};
      ```
@@ -486,9 +486,9 @@ title: transaction api
 		    'Content-Type': 'application/json'   
 		   },  
 		   body: 
-		   { 
-		      ”id“: 7   ,
-		     “jsonrpc”: '3.0',  
+		{
+		      "id": 7   ,
+		     "jsonrpc": 3.0,  
 			    "method":"signmultisigtx",
 			    "params":[
 			    	"test1",
