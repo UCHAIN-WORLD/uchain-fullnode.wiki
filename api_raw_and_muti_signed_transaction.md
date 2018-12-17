@@ -207,16 +207,16 @@ title: transaction api
 		    'Content-Type': 'application/json'   
 		   },  
 		   body: 
-		   { 
-		      ”id“: 7   ,
-		     “jsonrpc”: '3.0',  
-		    "method":"checkpublickey",
-		    "params":[
-		    	"test1",
-		    	"456789",
-		    	"UVgjjVHYn9XF72dXW2mdYEFWHA1qNziyNb"
-		    ]
-		   },  
+		     { 
+         "id": 7   ,
+        "jsonrpc": 3.0,  
+       "method":"checkpublickey",
+       "params":[
+       	"test1",
+       	"456789",
+       	"UVgjjVHYn9XF72dXW2mdYEFWHA1qNziyNb"
+       ]
+      },  
 		   json: true   
 		};
      ```
@@ -248,9 +248,9 @@ title: transaction api
 		    'Content-Type': 'application/json'   
 		   },  
 		   body: 
-		   { 
-		      ”id“: 7   ,
-		     “jsonrpc”: '3.0',  
+	 { 
+		      "id": 7   ,
+		     "jsonrpc": 3.0,  
 		    "method":"createmultisigtx",
 		    "params":[
 		    	{
@@ -289,21 +289,21 @@ title: transaction api
 		    'Content-Type': 'application/json'   
 		   },  
 		   body: 
-		   { 
-		      ”id“: 7   ,
-		     “jsonrpc”: '3.0',  
-		     "method":"createmultisigtx",
-			    "params":[
-			    	{
-			    		"symbol":"BLOCK",
-			    		"type":3
-			    	},
-			    	"test1",
-			    	"456789",
-			    	"34EHRzpwKmFno8zPi3YvXBgqwzZGbYhS3a",
-			    	"MKow3n2psKMwLuzufxoJzPycTyEiUcFJSQ",
-			    	333
-			    ]
+		 { 
+		      "id": 7   ,
+		     "jsonrpc": 3.0,  
+		    "method":"createmultisigtx",
+		    "params":[
+		    	{
+		    		"symbol":"BLOCK",
+		    		"type":3
+		    	},
+		    	"test1",
+		    	"456789",
+		    	"34EHRzpwKmFno8zPi3YvXBgqwzZGbYhS3a",
+		    	"MKow3n2psKMwLuzufxoJzPycTyEiUcFJSQ",
+		    	333
+		    ]
 		   },  
 		   json: true   
 		};
@@ -328,9 +328,9 @@ title: transaction api
 		    'Content-Type': 'application/json'   
 		   },  
 		   body: 
-		   { 
-		      ”id“: 7   ,
-		     “jsonrpc”: '3.0',  
+	   { 
+		      "id": 7   ,
+		     "jsonrpc": 3.0,  
 		     "method":"createmultisigaddress",
 			    "params":[
 			    	{
@@ -382,9 +382,9 @@ title: transaction api
 		    'Content-Type': 'application/json'   
 		   },  
 		   body: 
-		   { 
-		      ”id“: 7   ,
-		     “jsonrpc”: '3.0',  
+	   { 
+		      "id": 7   ,
+		     "jsonrpc": 3.0,  
 		    "method":"showmultisigaddresses",
 		    "params":[
 		    	"test1",
