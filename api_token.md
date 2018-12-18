@@ -1,5 +1,4 @@
 
-
 title: token
 ---
 ***
@@ -35,7 +34,7 @@ title: token
     ```json
     {
 	"id" : 7,
-	"jsonrpc" : "2.0",
+	"jsonrpc" : "3.0",
 	"result" : 
     {
     	"hash" : "2a8e2a4132f2519da3d6bb26a3833c2f6f081b5ddb18247c781d585b821b90a8",
@@ -140,7 +139,7 @@ title: token
     ```json
 	{
 	"id" : 7,
-	"jsonrpc" : "2.0",
+	"jsonrpc" : "3.0",
 	"result" : 
     {
     	"hash" : "fbc32557334266bf5fcfcb9a02b06487923a6791477803d8c3b3a0b8ac39bc18",
@@ -241,7 +240,7 @@ title: token
     ```json
 	{
 	"id" : 7,
-	"jsonrpc" : "2.0",
+	"jsonrpc" : "3.0",
 	"result" : 
 	[
 		{
@@ -297,7 +296,7 @@ title: token
     ```json
 	{
 	"id" : 7,
-	"jsonrpc" : "2.0",
+	"jsonrpc" : "3.0",
 	"result" : 
 	[
 		{
@@ -345,7 +344,7 @@ title: token
     ```json
 	{
 	"id" : 7,
-	"jsonrpc" : "2.0",
+	"jsonrpc" : "3.0",
 	"result" : 
 	[
 		{
@@ -403,7 +402,7 @@ title: token
     ```json
 	{
 	"id" : 7,
-	"jsonrpc" : "2.0",
+	"jsonrpc" : "3.0",
 	"result" : 
 	[
 		{
@@ -468,7 +467,7 @@ title: token
 		"message" : "Cannot send 'BLOCK' token in this way.Please use sendtokenfrom command."
 	},
 	"id" : 7,
-	"jsonrpc" : "2.0"
+	"jsonrpc" : "3.0"
 }
 
     ```
@@ -505,7 +504,7 @@ title: token
     ```json
 	{
 	"id" : 7,
-	"jsonrpc" : "2.0",
+	"jsonrpc" : "3.0",
 	"result" : 
 	{
 		"hash" : "33ed7d121aebd29aad2ef236c706b4beaabd4a7c746fe283406277e29737cb14",
