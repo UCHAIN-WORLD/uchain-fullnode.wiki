@@ -108,8 +108,8 @@ title: block
 * ### `showheaderext`
     similar to showblockheader
     * Parameters (positional)
-    1. `ACCOUNTNAME` Account name.
-    2. `ACCOUNTAUTH` Account password/authorization.
+    1. `WALLETNAME` Wallet name.
+    2. `WALLETAUTH` Wallet password/authorization.
     * Example
     ```sh
    $ uc-cli showheaderext tony4 456789 30
@@ -240,7 +240,7 @@ title: block
 ***
 
 * ### `showtxs`
-    List transactions details of this account.
+    List transactions details of this wallet.
     * Parameters (named)
     1. `-a` or `[--address]` Address.
     2. `-e` or `[--height]` Get tx according height. eg: -e start-height:end-height will return tx between [start-height, end-height)
@@ -248,8 +248,8 @@ title: block
     4. `-l` or `[--limit]` Transaction count per page.
     5. `-s` or `[--symbol]` Asset symbol.
     * Parameters (positional)
-    1. `ACCOUNTNAME` Account name.
-    2. `ACCOUNTAUTH` Account password/authorization.
+    1. `WALLETNAME` Wallet name.
+    2. `WALLETAUTH` Wallet password/authorization.
 
     * Example
     ```sh

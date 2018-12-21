@@ -35,17 +35,17 @@ List all the commands.
 ```
 Get one command usage for example:
 ```
-./uc-cli createaccount -h
+./uc-cli createwallet -h
 ```
 
 Guide the usage to Test for example:
 ```
-./uc-cli createaccount testexample 123456
+./uc-cli createwallet testexample 123456
 ```
-![image](https://raw.githubusercontent.com/wiki/yangguanglu/pics/createaccounttest.jpg)
+![image](https://raw.githubusercontent.com/wiki/yangguanglu/pics/createwallettest.jpg)
 All the command lines of UChain is https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/commands.
 
-Before you start our intresting functional testing, you should create your account and that's the example.Please keep the mnemonic word in your mind. Then you can give your address to us on the telegram and we can give you ucn bits to test.
+Before you start our intresting functional testing, you should create your wallet and that's the example.Please keep the mnemonic word in your mind. Then you can give your address to us on the telegram and we can give you ucn bits to test.
 If you want to receive ucn,please wait minutes until the block height synchronize to the highest.We estimate that the height may be 400000 when you can receive the ucn we send to you.
 
 ### Step 4: Submit bug when you find one.
@@ -81,7 +81,7 @@ ifAllowUserToPlay:YES
 4.User
 ```
 address:UNKNOWN
-duty:create your own account and send one address of yours to 
+duty:create your own wallet and send one address of yours to 
      Foundation Chairman to get ucn .
      Use the ucn to do test and send ucn to each other.Vote for miners.
 ifAllowUserToPlay:YES

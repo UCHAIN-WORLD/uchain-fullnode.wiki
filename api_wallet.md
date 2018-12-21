@@ -1,12 +1,12 @@
-title: account api
+title: wallet api
 ---
 
 
 ## API List
 ***
 
-* ### `createaccount`
-    Generate a new account from this wallet.
+* ### `createwallet`
+    Generate a new wallet from this wallet.
    * JS Parameters
      ```js
 	   { 
@@ -20,7 +20,7 @@ title: account api
 		    
 		    { 
                        "jsonrpc": "3.0",  
-                       "method": "createaccount",  
+                       "method": "createwallet",  
                        "params": ["test", "123456"],
                        "id":7
       
@@ -49,8 +49,8 @@ title: account api
 
 ***
 
-* ### `checkaccountinfo`
-    List a brief information of the account.
+* ### `checkwalletinfo`
+    List a brief information of the wallet.
     * JS Parameters
      ```js
 	   { 
@@ -63,7 +63,7 @@ title: account api
 		   body: 
 		   { 
 		     "jsonrpc": "3.0",  
-		     "method":"checkaccountinfo",
+		     "method":"checkwalletinfo",
 		     "params":["test", "123456", "mistake"],
 		      "id": 7   
 		   },  
@@ -86,8 +86,8 @@ title: account api
 
     ```
 ***
-* ### `deleteaccount`
-    deleteaccount
+* ### `deletewallet`
+    deletewallet
     * JS Parameters
      ```js
 	   { 
@@ -100,7 +100,7 @@ title: account api
 		   body: 
 		   { 
 		     "jsonrpc": "3.0",  
-		     "method":"deleteaccount",
+		     "method":"deletewallet",
 	             "params":["test", "123456", "mistake"],
 		      "id": 7   
 		   },  
@@ -122,8 +122,8 @@ title: account api
 
     ```
 ***
-* ### `importaccount`
-    importaccount using mnemonic word
+* ### `importwallet`
+    importwallet using mnemonic word
    * JS Parameters
      ```js
 	   { 
@@ -136,8 +136,8 @@ title: account api
 		   body: 
 		   { 
 		     "jsonrpc": "3.0",  
-		     "method":"importaccount",
-		     "params":["replace loud gym claim final general emotion leisure kingdom solid essence wedding walnut old surge sell bachelor brother adult creek wine unfold arrow roof ",{"accountname":"test1","password":"123456"}],
+		     "method":"importwallet",
+		     "params":["replace loud gym claim final general emotion leisure kingdom solid essence wedding walnut old surge sell bachelor brother adult creek wine unfold arrow roof ",{"walletname":"test1","password":"123456"}],
 		      "id": 7   
 		   },  
 		   json: true   
@@ -164,7 +164,7 @@ title: account api
 ***
 
 * ### `changepass`
-    change password of your specified account
+    change password of your specified wallet
     
 * JS Parameters
      ```js
@@ -240,7 +240,7 @@ title: account api
     ```
 ***
 * ### `showaddresses`
-    List available addresses of this account.
+    List available addresses of this wallet.
     * JS Parameters
      ```js
 	   { 
@@ -276,7 +276,7 @@ title: account api
 ***
 
 * ### `exportkeyfile`
-    export account as file
+    export wallet as file
    * JS Parameters
      ```js
 	   { 
@@ -310,7 +310,7 @@ title: account api
 
 ***
 * ### `importkeyfile`
-    import account from file
+    import wallet from file
    * JS Parameters
      ```js
 	   { 

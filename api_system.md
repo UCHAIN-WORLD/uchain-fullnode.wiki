@@ -76,7 +76,7 @@ title: system api
 			"peers" : 0,
 			"protocol_version" : 70012,
 			"token_count" : 2,
-			"wallet_account_count" : 10,
+			"wallet_wallet_count" : 10,
 			"wallet_version" : "0.0.2"
 		}
 	}

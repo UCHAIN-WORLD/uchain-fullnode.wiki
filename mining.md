@@ -9,8 +9,8 @@ title: mine
     * Parameters (named)
     1. `-n or `[--number]` The number of mining blocks, useful for testing. Defaults to 0, means no limit.
     * Parameters (positional)
-    1. `ACCOUNTNAME` Account name.
-    2. `ACCOUNTAUTH` Account password/authorization.
+    1. `WALLETNAME` Wallet name.
+    2. `WALLETAUTH` Wallet password/authorization.
     3. `ADDRESS` The mining target address. Defaults to empty, means a new address will be generated.
 
     * Example
@@ -22,8 +22,8 @@ title: mine
 * ### `stopmining`
     stop solo mining.
     * Parameters (positional)
-    1. `ACCOUNTNAME`  Administrator required.(administrator_required is true) 
-    2. `ACCOUNTAUTH` Account password/authorization.
+    1. `WALLETNAME`  Administrator required.(administrator_required is true) 
+    2. `WALLETAUTH` Wallet password/authorization.
     * Example
     ```sh
     ./bin/uc-cli stopmining tony4 123456

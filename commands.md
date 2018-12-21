@@ -1,6 +1,6 @@
 * ### command line
   * [system](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/system)
-  * [account](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/account)
+  * [wallet](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/wallet)
   * [ucn](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/ucn)
   * [mining](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/mining)
   * [block and transaction](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/block-and-transaction)

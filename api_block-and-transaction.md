@@ -358,7 +358,7 @@ title: block
 ***
 
 * ### `showtxs`
-    List transactions details of this account.
+    List transactions details of this wallet.
    * JS Parameters
      ```js
 	   { 

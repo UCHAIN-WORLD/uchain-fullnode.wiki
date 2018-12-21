@@ -316,8 +316,8 @@ title: token
 
     ```
         ***
-* ### `showaccounttoken`
-    show account token.  
+* ### `showwallettoken`
+    show wallet token.  
     * JS Parameters
      ```js
 	   { 
@@ -331,7 +331,7 @@ title: token
 			   { 
 		      "id": 7   ,
 		     "jsonrpc": 3.0,  
-			    "method":"showaccounttoken",
+			    "method":"showwallettoken",
 			    "params":[
 			    	"snake02",
 			    	"123456"

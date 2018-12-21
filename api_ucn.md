@@ -173,7 +173,7 @@ title: ucn api
 
 ***
 * ### `sendfrom`
-    send ucn from a specified uid/address of this account to target uid/address, mychange goes to from_uid/address.   
+    send ucn from a specified uid/address of this wallet to target uid/address, mychange goes to from_uid/address.   
      * JS Parameters
      ```js
 	   { 
@@ -340,7 +340,7 @@ title: ucn api
 ***
 
 * ### `showbalances`
-    List all balance details of each address of this account. defaults show
+    List all balance details of each address of this wallet. defaults show
 non-zero unspent address.  
     * JS Parameters
      ```js
@@ -421,7 +421,7 @@ non-zero unspent address.
 ***
 
 * ### `showbalance`
-    Show total balance details of this account.
+    Show total balance details of this wallet.
      * JS Parameters
      ```js
 	   { 

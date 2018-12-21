@@ -7,7 +7,7 @@
   * [UCHAIN User Story](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/uchain-user-story-and-development-plan)
 * ### command line
   * [system](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/system)
-  * [account](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/account)
+  * [wallet](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/wallet)
   * [ucn](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/ucn)
   * [mining](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/mining)
   * [block and transaction](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/block-and-transaction)
@@ -16,7 +16,7 @@
 
 * ### api
   * [system](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/api_system)
-  * [account](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/api_account)
+  * [wallet](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/api_wallet)
   * [ucn](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/api_ucn)
   * [mining](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/api_mining)
   * [block and transaction](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/api_block-and-transaction)

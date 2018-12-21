@@ -17,10 +17,10 @@ Milestone: Developed the original version of the public chain.
 Objective: Modify the consensus algorithm to improve the tps, transplant the EOS consensus algorithm into the public chain project, and pass the test. The revision consensus is completed, tps reaches 1500 or so, and cannot be forked frequently.
 Duration: 18 working days (including 3 working days).
 Milestone: Developed a new consensus version.
-## Account model
-Objective: Develop a new account model based on the new consensus. The new account can be used to send and receive tokens instead of addresses to form a digital identity.
+## Wallet model
+Objective: Develop a new wallet model based on the new consensus. The new wallet can be used to send and receive tokens instead of addresses to form a digital identity.
 Duration: 12 working days (including 2 working days test).
-Milestone: Develop a new account model version (you can test the online line at this time).
+Milestone: Develop a new wallet model version (you can test the online line at this time).
 
 ## Sub-chain development
 Target: The sub-chain transaction record is wound, and the main network address or digital identity can send and receive sub-chain tokens, sub-chain extension models, and the like.
@@ -43,7 +43,7 @@ Microservices: To be determined.
 
 ## Summari
 
-| | Pre-work | Basic research and development | Consensus development | Account model |Sub-chain development | Smart Contract| Late work
+| | Pre-work | Basic research and development | Consensus development | Wallet model |Sub-chain development | Smart Contract| Late work
 | ------------- |:-------------:| -----:| -----:|-----:|-----:|-----:|-----:|
 |Goals| make sure of the plan| Reconstructing mature projects|Enhance tps and stability and safety|Digital identity implementation| Implement subchain function| implementation of dapp|Development of api and sdk|
 |Duration| 5 | 12 | 18|12| 23|18|15|

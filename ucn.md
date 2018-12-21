@@ -7,8 +7,8 @@ title: ucn
     1. `-f` or `[--fee]` The fee of tx. default_value 10000 ucn bits
     2. `-m` or `[--memo]` The memo to descript transaction
     * Parameters (positional)
-    1. `ACCOUNTNAME` Account name.
-    2. `ACCOUNTAUTH` Account password/authorization.
+    1. `WALLETNAME` Wallet name.
+    2. `WALLETAUTH` Wallet password/authorization.
     3. `TO_` Send to this address
     4. `AMOUNT` How many you will spend
     * Example
@@ -68,8 +68,8 @@ title: ucn
     2. `-c` or `[--change]` Change to this address/uid, should be yours.
     3. `-r` or `[--receivers]` Send to [address:amount]
     * Parameters (positional)
-    1. `ACCOUNTNAME` Account name.
-    2. `ACCOUNTAUTH` Account password/authorization.
+    1. `WALLETNAME` Wallet name.
+    2. `WALLETAUTH` Wallet password/authorization.
  
 
     * Example
@@ -134,13 +134,13 @@ title: ucn
 
 ***
 * ### `sendfrom`
-    send ucn from a specified uid/address of this account to target uid/address, mychange goes to from_uid/address.    * Parameters (named)
+    send ucn from a specified uid/address of this wallet to target uid/address, mychange goes to from_uid/address.    * Parameters (named)
     1. `-f` or `[--fee]` The fee of tx. default_value 10000 ucn bits
     2. `-m` or `[--memo]` The memo to descript transaction
     3. `-c` or `[--change]` Change to this uid/address,should be yours. 
     * Parameters (positional)
-    1. `ACCOUNTNAME` Account name.
-    2. `ACCOUNTAUTH` Account password/authorization.
+    1. `WALLETNAME` Wallet name.
+    2. `WALLETAUTH` Wallet password/authorization.
     3. `FROMADDRESS` Send from this address
     4. `TO_` Send to this address
     5. `AMOUNT` How many you will spend
@@ -201,8 +201,8 @@ title: ucn
     2. `-d` or `[--deposit]` Deposits support [10, 45, 120, 240, 540] days. defaluts to 10 days
     3. `-f` or `[--fee]` The fee of tx. default_value 10000 UCN bits
     * Parameters (positional)
-    1. `ACCOUNTNAME` Account name.
-    2. `ACCOUNTAUTH` Account password/authorization.
+    1. `WALLETNAME` Wallet name.
+    2. `WALLETAUTH` Wallet password/authorization.
     3. `AMOUNT` How many you will deposit.
 
     * Example
@@ -258,7 +258,7 @@ title: ucn
 ***
 
 * ### `showbalances`
-    List all balance details of each address of this account. defaults show
+    List all balance details of each address of this wallet. defaults show
 non-zero unspent address.  
     * Parameters (named)
     1. `-n` or `[--nozero]` List non-zero upsent records.
@@ -267,8 +267,8 @@ non-zero unspent address.
     4. `-h` or `[--help]` Get a description and instructions for this command.
     5. `-l` or `[--lesser_equal]` Lesser than UCN bits. 
     * Parameters (positional)
-    1. `ACCOUNTNAME` Account name.
-    2. `ACCOUNTAUTH` Account password/authorization.
+    1. `WALLETNAME` Wallet name.
+    2. `WALLETAUTH` Wallet password/authorization.
 
     * Example
     ```sh
@@ -321,10 +321,10 @@ non-zero unspent address.
 ***
 
 * ### `showbalance`
-    Show total balance details of this account.
+    Show total balance details of this wallet.
     * Parameters (positional)
-    1. `ACCOUNTNAME` Account name.
-    2. `ACCOUNTAUTH` Account password/authorization.
+    1. `WALLETNAME` Wallet name.
+    2. `WALLETAUTH` Wallet password/authorization.
     * Example
     ```sh
    $ uc-cli showbalance tony0 123456

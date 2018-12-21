@@ -9,8 +9,8 @@ title: system
 * ### `shutdown`
     stop ucd.
     * Parameters (positional)
-    1. `ADMINNAME` Account name.
-    2. `ADMINAUTH` Account password/authorization.
+    1. `ADMINNAME` Wallet name.
+    2. `ADMINAUTH` Wallet password/authorization.
     * Example
     ```sh
    $ uc-cli shutdown tony4 456789
@@ -20,8 +20,8 @@ title: system
 * ### `showinfo`
     display infomation of the blockchain.
     * Parameters (positional)
-    1. `ADMINNAME` Account name.
-    2. `ADMINAUTH` Account password/authorization.
+    1. `ADMINNAME` Wallet name.
+    2. `ADMINAUTH` Wallet password/authorization.
     * Example
     ```sh
    $ uc-cli showinfo tony4 456789
@@ -35,7 +35,7 @@ title: system
     	"protocol_version" : 70012,
     	"testnet" : false,
     	"token_count" : 2,
-    	"wallet_account_count" : 3,
+    	"wallet_wallet_count" : 3,
     	"wallet_version" : "0.0.2"
     }
     ```

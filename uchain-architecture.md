@@ -57,7 +57,7 @@ Bitcoin network protocol data management, involving node discovery, transaction 
 3. Memory Pool<br>
 Maintain transactions that are not in the block.
 4. Data Storage<br>
-  In-memory database and persistence operations involving maintenance of blocks, transactions, accounts, UIDs, Tokens, and other data structures.
+  In-memory database and persistence operations involving maintenance of blocks, transactions, wallets, UIDs, Tokens, and other data structures.
 5. Verification engine<br>
 Transaction verification, memory pool verification, package-in-block verification, orphan block pool verification, and verification of legality in the middle of the fork.
 6. RPC<br>

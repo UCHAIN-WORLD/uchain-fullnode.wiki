@@ -9,8 +9,8 @@ title: token
     3. `-i` or `[--memo]` Attached memo for this transaction.                         
     5. `-m` or `[--model]` The token offering model by block height. TYPE=1 -  fixed quantity model; TYPE=2 - specify parameters;  LQ - Locked Quantity each period; LP - Locked Period, numeber of how many blocks; UN - Unlock  Number, number of how many LPs; eg:  TYPE=1;LQ=9000;LP=60000;UN=3 TYPE=2;LQ=9000;LP=60000;UN=3;UC=20000,20000,20000;UQ=3000,3000,3000 defaults to disable.
     * Parameters (positional)
-    1. `ACCOUNTNAME` Account name.
-    2. `ACCOUNTAUTH` Account password/authorization. 
+    1. `WALLETNAME` Wallet name.
+    2. `WALLETAUTH` Wallet password/authorization. 
     3. `TO_` Asset receiver uid/address.                         
     4. `TOKEN` Asset token symbol.                
     5. `AMOUNT` Asset integer bits. see token <decimal_number>. 
@@ -96,8 +96,8 @@ title: token
     3. `-i` or `[--memo]` Attached memo for this transaction.                         
     5. `-m` or `[--model]` The token offering model by block height. TYPE=1 -  fixed quantity model; TYPE=2 - specify parameters;  LQ - Locked Quantity each period; LP - Locked Period, numeber of how many blocks; UN - Unlock  Number, number of how many LPs; eg:  TYPE=1;LQ=9000;LP=60000;UN=3 TYPE=2;LQ=9000;LP=60000;UN=3;UC=20000,20000,20000;UQ=3000,3000,3000 defaults to disable.
     * Parameters (positional)
-    1. `ACCOUNTNAME` Account name.
-    2. `ACCOUNTAUTH` Account password/authorization. 
+    1. `WALLETNAME` Wallet name.
+    2. `WALLETAUTH` Wallet password/authorization. 
     3. `FROM_` From uid/address                                    
     4. `TO_` Asset receiver uid/address.                         
     5. `SYMBOL` Asset symbol.                
@@ -180,8 +180,8 @@ title: token
     * Parameters (named)
     1. `-c` or `[--cert]`  If specified, then only get related cert. Default is not specified.
     * Parameters (positional)
-    1. `ACCOUNTNAME` Account name.
-    2. `ACCOUNTAUTH` Account password/authorization.    
+    1. `WALLETNAME` Wallet name.
+    2. `WALLETAUTH` Wallet password/authorization.    
     * Example
     ```sh
   $ uc-cli showtokens yang 123456
@@ -224,18 +224,18 @@ title: token
     ]
     ```
         ***
-* ### `showaccounttoken`
-    show account token.  
+* ### `showwallettoken`
+    show wallet token.  
     * Parameters (named)
     1. `-c` or `[--cert]`  If specified, then only get related cert. Default is not specified.
     2. `-d` or `[--deposited]` If specified, then only get deposited tokens. Default is not specified. 
     * Parameters (positional)
-    1. `ACCOUNTNAME` Account name.
-    2. `ACCOUNTAUTH` Account password/authorization.  
+    1. `WALLETNAME` Wallet name.
+    2. `WALLETAUTH` Wallet password/authorization.  
     3. `SYMBOL` Asset symbol. If not specified, will show whole network token symbols.
     * Example
     ```sh
-  $ uc-cli showaccounttoken yang 123456
+  $ uc-cli showwallettoken yang 123456
     [
     	{
     		"address" : "UXFQvGKWh8GzEtV1RNw2Vo1abnynPy58u1",
@@ -298,8 +298,8 @@ title: token
     1. `-c` or `[--cert]`  If specified, then only get related cert. Default is not specified.
     2. `-m` or `[--card]` If specified, then only destroy related card. Default is not specified. 
     * Parameters (positional)
-    1. `ACCOUNTNAME`          Account name required.                              
-    2. `ACCOUNTAUTH`          Account password(authorization) required.           
+    1. `WALLETNAME`          Wallet name required.                              
+    2. `WALLETAUTH`          Wallet password(authorization) required.           
     3. `SYMBOL`               The token will be destroyed.                        
     4. `AMOUNT`               Asset integer bits. see token <decimal_number>. 
     * Example
@@ -383,8 +383,8 @@ title: token
     1. `-f` or `[--fee]`  Transaction fee. defaults to 10000 UCN bits.
     2. `-r` or `[--receivers]` vote to [uid/address:ucn_bits]. 
     * Parameters (positional)
-    1. `ACCOUNTNAME`          Account name required.                              
-    2. `ACCOUNTAUTH`          Account password(authorization) required. 
+    1. `WALLETNAME`          Wallet name required.                              
+    2. `WALLETAUTH`          Wallet password(authorization) required. 
     2. `FROM_` The address to deposit some ucn for 48h. 
     * Example
     ```sh
