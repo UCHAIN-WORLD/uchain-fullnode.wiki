@@ -10,8 +10,8 @@ title: wallet
     * Parameters (named)
     1. `-l` or `[--language]` Options are 'en', 'es', 'ja', 'zh_Hans', 'zh_Hant' and 'any', defaults to 'en'.
     * Parameters (positional)
-    1. `WALLETNAME` Wallet name.
-    2. `WALLETAUTH` Wallet password/authorization.
+    1. `WALLET_NAME` Wallet name.
+    2. `WALLET_AUTH` Wallet password/authorization.
     * Example
     ```sh
     $ uc-cli createwallet tony4 123456
@@ -31,8 +31,8 @@ title: wallet
 * ### `checkwalletinfo`
     List a brief information of the wallet.
     * Parameters (positional)
-    1. "WALLETNAME" Wallet name.
-    2. "WALLETAUTH" Wallet password/authorization.
+    1. "WALLET_NAME" Wallet name.
+    2. "WALLET_AUTH" Wallet password/authorization.
     3. "LASTWORD"  The last word of your mnemonic words. 
     
     * Example
@@ -48,8 +48,8 @@ title: wallet
 * ### `deletewallet`
     deletewallet
     * Parameters (positional)
-    1. `WALLETNAME` Wallet name.
-    2. `WALLETAUTH` Wallet password/authorization.
+    1. `WALLET_NAME` Wallet name.
+    2. `WALLET_AUTH` Wallet password/authorization.
     3. `LASTWORD` The last word of your private-key phrase.
     * Example
     ```sh
@@ -91,8 +91,8 @@ title: wallet
     * Parameters (named)
     1. `-p` or `[--password]` New password/authorization.
     * Parameters (positional)
-    1. `WALLETNAME` Wallet name.
-    2. `WALLETAUTH` Wallet password/authorization.
+    1. `WALLET_NAME` Wallet name.
+    2. `WALLET_AUTH` Wallet password/authorization.
 
     * Example
     ```sh
@@ -108,8 +108,8 @@ title: wallet
     * Parameters (named)
     1. `-n` or `[--number]` The address count.
     * Parameters (positional)
-    1. `WALLETNAME` Wallet name.
-    2. `WALLETAUTH` Wallet password/authorization.
+    1. `WALLET_NAME` Wallet name.
+    2. `WALLET_AUTH` Wallet password/authorization.
     * Example
     ```sh
     $ uc-cli addaddress tony4 456789
@@ -137,8 +137,8 @@ title: wallet
 * ### `showaddresses`
     List available addresses of this wallet.
     * Parameters (positional)
-    1. `WALLETNAME` Wallet name.
-    2. `WALLETAUTH` Wallet password/authorization.
+    1. `WALLET_NAME` Wallet name.
+    2. `WALLET_AUTH` Wallet password/authorization.
     * Example
     ```sh
     uc-cli showaddresses tony4 456789
@@ -155,8 +155,8 @@ title: wallet
     * Parameters (named)
     1. `-d` or `[--data]` If specified, the keyfile content will be append to the report, rather than to local file     specified by DESTINATION.
     * Parameters (positional)
-    1. `WALLETNAME` Wallet name.
-    2. `WALLETAUTH` Wallet password/authorization. This is also used to encrypt the keyfile.
+    1. `WALLET_NAME` Wallet name.
+    2. `WALLET_AUTH` Wallet password/authorization. This is also used to encrypt the keyfile.
     3. `LASTWORD` The last word of your master private-key phrase.
     4. `DESTINATION` The keyfile storage path to.
     * Example
@@ -169,8 +169,8 @@ title: wallet
 * ### `importkeyfile`
     import wallet from file
     * Parameters (positional)
-    1. `WALLETNAME` Wallet name.
-    2. `WALLETAUTH` Wallet password/authorization. This is also used to decrypt the keyfile.
+    1. `WALLET_NAME` Wallet name.
+    2. `WALLET_AUTH` Wallet password/authorization. This is also used to decrypt the keyfile.
     3. `FILE` key file path.
     4. `FILECONTENT` key file content. This will omit the `FILE` argument if specified.
     * Example

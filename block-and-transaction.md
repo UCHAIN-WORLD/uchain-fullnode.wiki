@@ -108,8 +108,8 @@ title: block
 * ### `showheaderext`
     similar to showblockheader
     * Parameters (positional)
-    1. `WALLETNAME` Wallet name.
-    2. `WALLETAUTH` Wallet password/authorization.
+    1. `WALLET_NAME` Wallet name.
+    2. `WALLET_AUTH` Wallet password/authorization.
     * Example
     ```sh
    $ uc-cli showheaderext tony4 456789 30
@@ -248,8 +248,8 @@ title: block
     4. `-l` or `[--limit]` Transaction count per page.
     5. `-s` or `[--symbol]` Asset symbol.
     * Parameters (positional)
-    1. `WALLETNAME` Wallet name.
-    2. `WALLETAUTH` Wallet password/authorization.
+    1. `WALLET_NAME` Wallet name.
+    2. `WALLET_AUTH` Wallet password/authorization.
 
     * Example
     ```sh

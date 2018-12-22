@@ -78,8 +78,8 @@ title: transaction
 * ### `signrawtx`
     signrawtx
     * Parameters (positional)
-    1. `WALLETNAME`  Wallet name required.
-    2. `WALLETAUTH`  Wallet password(authorization) required.
+    1. `WALLET_NAME`  Wallet name required.
+    2. `WALLET_AUTH`  Wallet password(authorization) required.
     3. `TRANSACTION`  The input Base16 transaction to sign.
  
     * Example
@@ -114,8 +114,8 @@ title: transaction
 * ### `checkpublickey`
     Show public key of address
     * Parameters (positional)
-    1. `WALLETNAME` Wallet name.
-    2. `WALLETAUTH` Wallet password/authorization.
+    1. `WALLET_NAME` Wallet name.
+    2. `WALLET_AUTH` Wallet password/authorization.
     3. `ADDRESS` Address.
 
     * Example
@@ -136,8 +136,8 @@ title: transaction
     2. `-s` or `[--symbol]` token name, not specify this option for UCN tx
     3. `-t` or `[--type]`   Transaction type, defaults to 0. 0 -- transfer ucn, 3 -- transfer token
     * Parameters (positional)
-    1. `WALLETNAME` Wallet name.
-    2. `WALLETAUTH` Wallet password/authorization.
+    1. `WALLET_NAME` Wallet name.
+    2. `WALLET_AUTH` Wallet password/authorization.
     3. `FROMADDRESS` Send from this address, must be a multi-signature script address. 
     4. `TOADDRESS` Send to this address
     5. `AMOUNT` How many you will spend
@@ -164,8 +164,8 @@ title: transaction
     4. `-n` or `[--publickeynum]` Wallet multisig public key number.
     5. `-s` or `[--selfpublickey]` the public key belongs to this wallet.
     * Parameters (positional)
-    1. `WALLETNAME` Wallet name.
-    2. `WALLETAUTH` Wallet password/authorization.
+    1. `WALLET_NAME` Wallet name.
+    2. `WALLET_AUTH` Wallet password/authorization.
     * Example
     ```sh
     $ uc-cli createmultisigaddress -m 2 -n 2 -s 0386e78227d2e2a80e5d99a727a48b67501ea87223634544a38ae1c1720e59167d -k 020633c5cc2314f8a464c888ca4c98c4eac69cb468ec2e904decb8a5973bc17d84 yang 123456
@@ -190,8 +190,8 @@ title: transaction
 * ### `showmultisigaddresses`
     Check multi-signed address.
     * Parameters (positional)
-    1. `WALLETNAME` Wallet name.
-    2. `WALLETAUTH` Wallet password/authorization.
+    1. `WALLET_NAME` Wallet name.
+    2. `WALLET_AUTH` Wallet password/authorization.
 
     * Example
     ```sh
@@ -218,8 +218,8 @@ title: transaction
     * ### `deletemultisigaddress`
     delete multi-signed address.
     * Parameters (positional)
-    1. `WALLETNAME` Wallet name.
-    2. `WALLETAUTH` Wallet password/authorization.
+    1. `WALLET_NAME` Wallet name.
+    2. `WALLET_AUTH` Wallet password/authorization.
 
     * Example
     ```sh
@@ -252,8 +252,8 @@ title: transaction
     1. `-b` or `[--broadcast]` Broadcast the tx if it is fullly signed, disabled by default.
     2. `-s` or `[--selfpublickey]` The private key of this public key will be used to sign.
     * Parameters (positional)
-    1. `WALLETNAME` Wallet name.
-    2. `WALLETAUTH` Wallet password/authorization.
+    1. `WALLET_NAME` Wallet name.
+    2. `WALLET_AUTH` Wallet password/authorization.
     3. `TRANSACTION` The input Base16 transaction to sign.
 
     * Example
