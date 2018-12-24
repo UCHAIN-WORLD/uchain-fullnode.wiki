@@ -4,7 +4,35 @@ title: system api
 
 ## API list
 ***
+* ### `help`
+    show command usage.
+    * JS Parameters
+    ```js
+     { 
+	   method: 'POST',  
+	   url: 'http://127.0.0.1:8707/rpc/v3',  
+	   headers:   
+	   {  
+	    'Content-Type': 'application/json'   
+	   },  
+	   body: 
+	   { 
+	     "jsonrpc": "3.0",  
+	     "method": "{COMMAND}",  
+	    "params": [ "test", "123456"],  
+	     "id": 7    
+	   },  
+	   json: true   
+	};
+     ```
 
+ * Response Exzample
+    ```json
+	{
+   "id": 7,
+   "jsonrpc": "3.0",
+   "result": "\nUsage: uc-cli shutdown [-h] [ADMINNAME] [ADMINAUTH]                      \n\nInfo: stop ucd.                                                          \n\nOptions (named):\n\n-h [--help]          Get a description and instructions for this command.\n\nArguments (positional):\n\nADMINNAME            admin name.                                         \nADMINAUTH            admin password/authorization.                       \n"
+}
 
 * ### `shutdown`
     stop ucd.
