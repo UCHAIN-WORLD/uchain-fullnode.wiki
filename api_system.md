@@ -38,7 +38,7 @@ title: system api
    ADMINNAME            admin name.                                         \n
    ADMINAUTH            admin password/authorization.                       \n"
 }
-
+***
 * ### `shutdown`
     stop ucd.
     * JS Parameters
