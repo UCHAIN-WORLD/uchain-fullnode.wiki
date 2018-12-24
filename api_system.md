@@ -31,7 +31,12 @@ title: system api
 	{
    "id": 7,
    "jsonrpc": "3.0",
-   "result": "\nUsage: uc-cli shutdown [-h] [ADMINNAME] [ADMINAUTH]                      \n\nInfo: stop ucd.                                                          \n\nOptions (named):\n\n-h [--help]          Get a description and instructions for this command.\n\nArguments (positional):\n\nADMINNAME            admin name.                                         \nADMINAUTH            admin password/authorization.                       \n"
+   "result": "\nUsage: uc-cli shutdown [-h] [ADMINNAME] [ADMINAUTH]                      \n\n
+   Info: stop ucd.                                                          \n\n
+   Options (named):\n\n-h [--help]          Get a description and instructions for this command.\n\n
+   Arguments (positional):\n\n
+   ADMINNAME            admin name.                                         \n
+   ADMINAUTH            admin password/authorization.                       \n"
 }
 
 * ### `shutdown`
