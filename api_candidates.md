@@ -21,8 +21,8 @@ title: candidates api
 	     "jsonrpc": "3.0",  
 	     "method": "registercandidate",  
 	    "params": [ "tony4", "123456"
-				    "75803388@qq.com",
-				    "192.168.16.168:5682"],  
+			"75803388@qq.com",
+			"192.168.16.168:5682"],  
 	     "id": 7    
 	   },  
 	   json: true   
@@ -241,7 +241,7 @@ title: candidates api
     ```
 ***
 * ### `showcandidate`
-      * JS Parameters
+	 * JS Parameters
     ```js
      { 
 	   method: 'POST',  
@@ -279,4 +279,4 @@ title: candidates api
 	}
 
 
-    ```v
+    ```
