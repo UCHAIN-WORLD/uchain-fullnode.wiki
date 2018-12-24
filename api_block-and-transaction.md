@@ -1,3 +1,4 @@
+
 title: block
 ---
 
@@ -144,6 +145,25 @@ title: block
 
 
     ```
+    get raw data of a block
+    * JS Parameters
+     ```js
+	   { 
+	     "jsonrpc": "3.0",  
+	     "method": "showblock",  
+	    "params": [ "20",{"json":false}],  
+	     "id": 7    
+	   };
+     ```
+	 * Response
+    ```json
+    {
+	"id" : 7,
+	"jsonrpc" : "3.0",
+	"result" : "010000009e25217bd73077824f0dbdd942f65bb37dbc7b4341196e2d3fc96243ab7852b2142e19f3e3b9f7817ec11fa3763101fe9aa67d374617ee6be50d25643357b446846a1b5c1400000001020000000135599d6fda6a193d82c1b4cba9f3741e0459f92d274ea1efc8d8e4fff4aab359000000006a4730440220641c009fe86e36a920d48fac332d0fa23a15a4503edfde2661b3af2b960c76b20220021b0e32b165323ac7bc59c83973cd82f336fdc4f6144a734381668982c9f8f80121035c482d4076fc4fc9cf2edc9f0bc5953bb9f0c36e87c33ec7bb8b251c86dab95cffffffff0100000000000000001976a914b1b798d0c2ce491ed9905c9ed5a73ce03c5c9ed288ac01000000020000000200000005424c4f434b080000000000000000000000"
+	}
+
+	```
     ***
 
 * ### `showblockheader`
