@@ -26,7 +26,7 @@ title: system api
 	};
      ```
 
- * Response Exzample
+ * Response (Example for shutdown)
     ```json
 	{
    "id": 7,
