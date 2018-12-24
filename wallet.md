@@ -107,6 +107,7 @@ title: wallet
     Generate new address for this wallet.
     * Parameters (named)
     1. `-n` or `[--number]` The address count.
+    2. `-o` or `[--operation]` The operation[ add|del ] to the target node address, default: add. 
     * Parameters (positional)
     1. `WALLET_NAME` Wallet name.
     2. `WALLET_AUTH` Wallet password/authorization.
