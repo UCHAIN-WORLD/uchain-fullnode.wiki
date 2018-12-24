@@ -3,7 +3,7 @@ title: wallet api
 
 
 ## API List
-***
+
 * ### `help`
     show command usage.
     * JS Parameters
