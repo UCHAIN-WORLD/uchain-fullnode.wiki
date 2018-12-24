@@ -613,4 +613,51 @@ title: token
 
 
     ```
-    
+ *** 
+* ### `showvote`
+    show vote amount of uid from a START_HEIGHT to a END_HEIGHT.  
+    * JS Parameters
+     ```js
+	   { 
+		   method: 'POST',  
+		   url: 'http://127.0.0.1:8707/rpc/v3',  
+		   headers:   
+		   {  
+		    'Content-Type': 'application/json'   
+		   },  
+		   body: 
+		      { 
+				     "jsonrpc": "3.0",  
+				     "method": "showvote",  
+				     "params": [ "75803388@qq.com",
+				    			"0",
+				    			"100"],  
+					  "id": 7    
+				   },  
+			   json: true   
+		};
+     ```
+     
+ ```json
+	 * Response
+	  {
+		"id" : 7,
+		"jsonrpc" : "3.0",
+		"result" : 
+		[
+			{
+				"address" : "UfEUeYUPL8pNW7g8taDQKbHjuawSwFJXiX",
+				"decimal_number" : 1,
+				"description" : "'VOTE' token is issued by blackhole.Users can use it to vote.",
+				"issuer" : "BLACKHOLE",
+				"locked_quantity" : 0,
+				"quantity" : 10000,
+				"secondaryissue_threshold" : 0,
+				"status" : "unspent",
+				"symbol" : "VOTE"
+			}
+		]
+	}
+
+
+   ```    
