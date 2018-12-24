@@ -13,7 +13,8 @@
   * [block and transaction](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/block-and-transaction)
   * [token](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/token)
   * [raw and muti signed transaction](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/raw-and-muti-signed-transaction)
-
+  * [uids](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/uids)
+  * [candidates](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/candidates)
 * ### api
   * [system](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/api_system)
   * [wallet](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/api_wallet)
@@ -22,6 +23,8 @@
   * [block and transaction](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/api_block-and-transaction)
   * [token](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/api_token)
   * [raw and muti signed transaction](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/api_raw_and_muti_signed_transaction)
+  * [uids](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/api_uids)
+  * [candidates](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/api_candidates)
 
 * ### testnet
   * [testnet](https://github.com/UCHAIN-WORLD/uchain-fullnode/wiki/testnet)
