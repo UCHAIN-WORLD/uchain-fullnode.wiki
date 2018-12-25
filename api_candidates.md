@@ -102,7 +102,7 @@ title: candidates api
 	   { 
 	     "jsonrpc": "3.0",  
 	     "method": "transfercandidate",  
-	    "params": [ "yang", "123456"
+	    "params": [ "yang", "123456",
 				    "75803388@qq.com",
 				    "192.168.16.160:5682"],  
 	     "id": 7    
