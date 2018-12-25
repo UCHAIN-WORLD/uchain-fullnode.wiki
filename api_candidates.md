@@ -20,7 +20,7 @@ title: candidates api
 	   { 
 	     "jsonrpc": "3.0",  
 	     "method": "registercandidate",  
-	    "params": [ "tony4", "123456"
+	    "params": [ "tony4", "123456",
 			"75803388@qq.com",
 			"192.168.16.168:5682"],  
 	     "id": 7    
