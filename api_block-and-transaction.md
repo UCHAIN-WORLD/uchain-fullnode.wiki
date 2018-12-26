@@ -1,4 +1,5 @@
 
+
 title: block
 ---
 
@@ -209,7 +210,62 @@ title: block
 
     ```
     ***
-    
+    * ### `showblockheaders`
+    get best blockheader in range
+    * JS Parameters
+     ```js
+	   { 
+		   method: 'POST',  
+		   url: 'http://127.0.0.1:8707/rpc/v3',  
+		   headers:   
+		   {  
+		    'Content-Type': 'application/json'   
+		   },  
+		   body: 
+		     { 
+                      "jsonrpc": "3.0",  
+                      "method": "showblockheaders",  
+					  "params": [ 
+				    	{"height":"1:2"}
+				    	],
+				         "id": 7   
+				       },  
+		   json: true   
+		};
+     ```
+	 * Response
+    ```json
+	{
+	"id" : 7,
+	"jsonrpc" : "3.0",
+	"result" : 
+	[
+		{
+			"hash" : "94f00e35fa3777326f2e678bdeb4d060894dc602b1b5ce96e3709d36a66c90bb",
+			"merkle_tree_hash" : "21919ae6e118dca40781fe06d2b81f20448f74cf1ecd106bb0fbe4452a343136",
+			"number" : 1,
+			"previous_block_hash" : "e3b1dbc8aa72ba41585c2b2910c7870a91f9abbd0298a9a06be2c736c929ded5",
+			"timestamp" : 1545810065,
+			"transaction_count" : 1,
+			"version" : 1
+		},
+		{
+			"hash" : "406f8f12841133a778826258a991c51585504d4a65cd9c848cde9e9dd461b382",
+			"merkle_tree_hash" : "11237543819acfbd0219881f5dfe66e61abdb3e2474589cebc5e5394cf301b70",
+			"number" : 2,
+			"previous_block_hash" : "94f00e35fa3777326f2e678bdeb4d060894dc602b1b5ce96e3709d36a66c90bb",
+			"timestamp" : 1545810065,
+			"transaction_count" : 1,
+			"version" : 1
+		}
+	]
+	}
+
+
+
+
+    ```
+    ***
 * ### `showheaderext`
     similar to showblockheader
    * JS Parameters
