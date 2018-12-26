@@ -1,3 +1,4 @@
+
 title: block
 ---
 
@@ -102,7 +103,46 @@ title: block
     }
     ```
     ***
-    
+    * ### `showblockheaders`
+    get best blockheader in range
+    * Parameters (named)
+    1.  `-e [--height]`        Get block headers according height eg: -e start-height:end-height will return tx between [start-height, end-height).
+
+    * Example
+    ```sh
+    $ uc-cli showblockheader -e 0:2
+    [
+	{
+		"hash" : "e3b1dbc8aa72ba41585c2b2910c7870a91f9abbd0298a9a06be2c736c929ded5",
+		"merkle_tree_hash" : "56e0ad1f4209e1168fcc1faf637d47ec913b1da53e2d50a41d60f6a6541f574a",
+		"number" : 0,
+		"previous_block_hash" : "0000000000000000000000000000000000000000000000000000000000000000",
+		"timestamp" : 1550073600,
+		"transaction_count" : 1,
+		"version" : 1
+	},
+	{
+		"hash" : "94f00e35fa3777326f2e678bdeb4d060894dc602b1b5ce96e3709d36a66c90bb",
+		"merkle_tree_hash" : "21919ae6e118dca40781fe06d2b81f20448f74cf1ecd106bb0fbe4452a343136",
+		"number" : 1,
+		"previous_block_hash" : "e3b1dbc8aa72ba41585c2b2910c7870a91f9abbd0298a9a06be2c736c929ded5",
+		"timestamp" : 1545810065,
+		"transaction_count" : 1,
+		"version" : 1
+	},
+	{
+		"hash" : "406f8f12841133a778826258a991c51585504d4a65cd9c848cde9e9dd461b382",
+		"merkle_tree_hash" : "11237543819acfbd0219881f5dfe66e61abdb3e2474589cebc5e5394cf301b70",
+		"number" : 2,
+		"previous_block_hash" : "94f00e35fa3777326f2e678bdeb4d060894dc602b1b5ce96e3709d36a66c90bb",
+		"timestamp" : 1545810065,
+		"transaction_count" : 1,
+		"version" : 1
+	}
+	]
+
+    ```
+    ***
 * ### `showheaderext`
     similar to showblockheader
     * Parameters (positional)
