@@ -36,6 +36,212 @@ title: token
    ADMINAUTH            admin password/authorization.                       \n"
 }
 ***
+
+* ### `createtoken`
+    create token.
+    * JS Parameters
+    ```js
+     { 
+	   method: 'POST',  
+	   url: 'http://127.0.0.1:8707/rpc/v3',  
+	   headers:   
+	   {  
+	    'Content-Type': 'application/json'   
+	   },  
+	   body: 
+	   { 
+	     "jsonrpc": "3.0",  
+	     "method": "createtoken",  
+	    "params": [ "yang", "123456",
+	               {
+	                   "issuer":"123456@qq.com",
+	                   "symbol":"bala",
+	                   "volume":"10000"
+	               }],  
+	     "id": 7    
+	   },  
+	   json: true   
+	};
+     ```
+
+ * Response 
+    ```json
+	{
+       "id": 7,
+       "jsonrpc": "3.0",
+       "result": {
+    	"address" : "",
+    	"decimal_number" : 0,
+    	"description" : "",
+    	"is_secondaryissue" : false,
+    	"issuer" : "123456@qq.com",
+    	"maximum_supply" : 10000,
+    	"secondaryissue_threshold" : 0,
+    	"status" : "unissued",
+    	"symbol" : "BALA"
+    }
+    }
+***
+
+* ### `deletetoken`
+    delete token.
+    * JS Parameters
+    ```js
+     { 
+	   method: 'POST',  
+	   url: 'http://127.0.0.1:8707/rpc/v3',  
+	   headers:   
+	   {  
+	    'Content-Type': 'application/json'   
+	   },  
+	   body: 
+	   { 
+	     "jsonrpc": "3.0",  
+	     "method": "deletetoken",  
+	    "params": [ "yang", "123456",
+	               {"symbol":"bala"}],  
+	     "id": 7    
+	   },  
+	   json: true   
+	};
+     ```
+
+ * Response 
+    ```json
+	{
+	"id" : 7,
+	"jsonrpc" : "3.0",
+	"result" : 
+	{
+		"status" : "deleted successfully",
+		"symbol" : "BALA"
+	}
+    }
+
+***
+
+* ### `registertoken`
+    Broadcast the token whole network.
+    * JS Parameters
+    ```js
+     { 
+	   method: 'POST',  
+	   url: 'http://127.0.0.1:8707/rpc/v3',  
+	   headers:   
+	   {  
+	    'Content-Type': 'application/json'   
+	   },  
+	   body: 
+	   { 
+	     "jsonrpc": "3.0",  
+	     "method": "registertoken",  
+	    "params": [ "yang", "123456","bala"],  
+	     "id": 7    
+	   },  
+	   json: true   
+	};
+     ```
+
+ * Response 
+    ```json
+	{
+	"id" : 7,
+	"jsonrpc" : "3.0",
+	"result" : 
+	{
+		"hash" : "19bc96f1e5ce3b69d0d97542ce4a355daafa186e75ab2749d04d7b5bd8e3b714",
+		"inputs" : 
+		[
+			{
+				"address" : "UkRYvsnfJkwSTAUCcZnqCK8sE1ZYJP6so7",
+				"previous_output" : 
+				{
+					"hash" : "32bca25c8c3b69fae98d25d6570b5f6671e01a9806f3bbb3f7e3ea9823d46b40",
+					"index" : 1
+				},
+				"script" : "[ 3045022100a7f4b8558b32e00cdac92c4bf380aa4852965be363e4f7e17543677ee6d45d3902203bd3c252a18de9f8f43b4546f6f580b5ea1c00738d4a27eaf837eed02a14866401 ] [ 0386e78227d2e2a80e5d99a727a48b67501ea87223634544a38ae1c1720e59167d ]",
+				"sequence" : 4294967295
+			},
+			{
+				"address" : "UNfrtAxhJRi83PjTPjV3yNPKnjLYR22Bhx",
+				"previous_output" : 
+				{
+					"hash" : "addc571765ee76b32eacf1c8e412b6e0eba1f302bcb16974bcadf250a547916b",
+					"index" : 2
+				},
+				"script" : "[ 30450221009fbf933b50c170286deb470da86c51bf7a9084a3035e68f7a20cc2eceac1622502203ee3ed41a915ab3c77645aabecdf3de21dacb136b0c701899469cd34bcdc244001 ] [ 027c99068f735e53064682b9ef1f548a00191b5ffb2fd9b9c8f32cde97793a0ed4 ]",
+				"sequence" : 4294967295
+			}
+		],
+		"lock_time" : "0",
+		"outputs" : 
+		[
+			{
+				"address" : "UNfrtAxhJRi83PjTPjV3yNPKnjLYR22Bhx",
+				"asset" : 
+				{
+					"address" : "UNfrtAxhJRi83PjTPjV3yNPKnjLYR22Bhx",
+					"decimal_number" : 0,
+					"description" : "",
+					"is_secondaryissue" : false,
+					"issuer" : "123456@qq.com",
+					"quantity" : 10000,
+					"secondaryissue_threshold" : 0,
+					"symbol" : "BALA",
+					"to_uid" : "123456@qq.com",
+					"type" : "token-issue"
+				},
+				"index" : 0,
+				"locked_height_range" : 0,
+				"script" : "dup hash160 [ 078910a58cea508623e2be9b38beb6e7d576e880 ] equalverify checksig",
+				"value" : 0
+			},
+			{
+				"address" : "UNfrtAxhJRi83PjTPjV3yNPKnjLYR22Bhx",
+				"asset" : 
+				{
+					"address" : "UNfrtAxhJRi83PjTPjV3yNPKnjLYR22Bhx",
+					"cert" : "domain",
+					"owner" : "123456@qq.com",
+					"symbol" : "BALA",
+					"to_uid" : "123456@qq.com",
+					"type" : "token-cert"
+				},
+				"index" : 1,
+				"locked_height_range" : 0,
+				"script" : "dup hash160 [ 078910a58cea508623e2be9b38beb6e7d576e880 ] equalverify checksig",
+				"value" : 0
+			},
+			{
+				"address" : "UNKAn2fsG5CPeP4s9mxTvJKSjmqqdwu3Tq",
+				"asset" : 
+				{
+					"type" : "ucn"
+				},
+				"index" : 2,
+				"locked_height_range" : 0,
+				"script" : "dup hash160 [ 039f445e123efa6e43a55fbb274e631646875a6a ] equalverify checksig",
+				"value" : 800000000000
+			},
+			{
+				"address" : "UNfrtAxhJRi83PjTPjV3yNPKnjLYR22Bhx",
+				"asset" : 
+				{
+					"type" : "ucn"
+				},
+				"index" : 3,
+				"locked_height_range" : 0,
+				"script" : "dup hash160 [ 078910a58cea508623e2be9b38beb6e7d576e880 ] equalverify checksig",
+				"value" : 80999017999200000
+			}
+		],
+		"version" : "4"
+	}
+    }
+
+
+***
+
 * ### `sendtokento`
     send token to someone.
    * JS Parameters
