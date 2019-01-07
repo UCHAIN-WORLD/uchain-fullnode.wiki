@@ -1,6 +1,176 @@
+
 title: token
 ---
+* ### `createtoken`
+    create token
+    * Parameters (named)
+    1. `-d` or `[--description]` The token data chuck, defaults to empty string.
+    2. `-i` or `[--issuer]` Issue must be specified as a UID symbol.            
+    3. `-n` or `[--decimalnumber]` The token amount decimal number, defaults to 0.                         
+    4. `-r` or `[--rate]` The percent threshold value when you secondary issue. 0, not allowed to secondary issue; -1, the token can be secondary issue freely; [1, 100], the token can be secondary issue when own percentage  greater than or equal to this value. Defaults to 0.
+    5. `-s` or `[--symbol]`  The token symbol, global uniqueness, only supports  UPPER-CASE alphabet and dot(.), eg: -.LAPTOP, dot separates prefix '-', It's impossible to create any token named with '-' prefix, but this issuer. 
+    6. `-v` or `[--volume]` The token maximum supply volume, with unit of integer bits.
+    * Parameters (positional)
+    1. `WALLET_NAME` Wallet name.
+    2. `WALLET_AUTH` Wallet password/authorization. 
+    * Example
+	 ```sh
+	 $ uc-cli createtoken -i 123456@qq.com -s bala -v 10000 yang 123456
+	 {
+	"address" : "",
+	"decimal_number" : 0,
+	"description" : "",
+	"is_secondaryissue" : false,
+	"issuer" : "123456@qq.com",
+	"maximum_supply" : 10000,
+	"secondaryissue_threshold" : 0,
+	"status" : "unissued",
+	"symbol" : "BALA"
+	}
+	```
+***
 
+* ### `deletetoken`
+    create token
+    * Parameters (named)
+    1. `-s` or `[--symbol]`  The token symbol/name. Global unique. 
+
+    * Parameters (positional)
+    1. `WALLET_NAME` Wallet name.
+    2. `WALLET_AUTH` Wallet password/authorization. 
+    * Example
+	 ```sh
+	 $ uc-cli deletetoken -s bala yang 123456
+	 {
+		"status" : "deleted successfully",
+		"symbol" : "BALA"
+	}
+	```
+***
+
+* ### `deletetoken`
+    create token
+    * Parameters (named)
+    1. `-s` or `[--symbol]`  The token symbol/name. Global unique. 
+
+    * Parameters (positional)
+    1. `WALLET_NAME` Wallet name.
+    2. `WALLET_AUTH` Wallet password/authorization. 
+    * Example
+	 ```sh
+	 $ uc-cli deletetoken -s bala yang 123456
+	 {
+		"status" : "deleted successfully",
+		"symbol" : "BALA"
+	}
+	```
+***
+
+* ### `registertoken`
+    Broadcast the token whole network.
+    * Parameters (named)
+    1. `-f` or `[--fee]` Transaction fee. defaults to 10000 UCN bits.                                    
+    2. `-m` or `[--model]` The token offering model by block height. TYPE=1 -  fixed quantity model; TYPE=2 - specify parameters;  LQ - Locked Quantity each period; LP - Locked Period, numeber of how many blocks; UN - Unlock  Number, number of how many LPs; eg:  TYPE=1;LQ=9000;LP=60000;UN=3 TYPE=2;LQ=9000;LP=60000;UN=3;UC=20000,20000,20000;UQ=3000,3000,3000 defaults to disable.
+    3. `-p` or `[--percentage]` Percentage of fee send to miner. minimum is 20.
+    * Parameters (positional)
+    1. `WALLET_NAME` Wallet name.
+    2. `WALLET_AUTH` Wallet password/authorization. 
+    3. `SYMBOL`  The token symbol, global uniqueness, only supports UPPER-CASE alphabet and dot(.)
+  
+    * Example
+    ```sh
+  $ uc-cli registertoken yang 123456 BALA
+  {
+		"hash" : "19bc96f1e5ce3b69d0d97542ce4a355daafa186e75ab2749d04d7b5bd8e3b714",
+		"inputs" : 
+		[
+			{
+				"address" : "UkRYvsnfJkwSTAUCcZnqCK8sE1ZYJP6so7",
+				"previous_output" : 
+				{
+					"hash" : "32bca25c8c3b69fae98d25d6570b5f6671e01a9806f3bbb3f7e3ea9823d46b40",
+					"index" : 1
+				},
+				"script" : "[ 3045022100a7f4b8558b32e00cdac92c4bf380aa4852965be363e4f7e17543677ee6d45d3902203bd3c252a18de9f8f43b4546f6f580b5ea1c00738d4a27eaf837eed02a14866401 ] [ 0386e78227d2e2a80e5d99a727a48b67501ea87223634544a38ae1c1720e59167d ]",
+				"sequence" : 4294967295
+			},
+			{
+				"address" : "UNfrtAxhJRi83PjTPjV3yNPKnjLYR22Bhx",
+				"previous_output" : 
+				{
+					"hash" : "addc571765ee76b32eacf1c8e412b6e0eba1f302bcb16974bcadf250a547916b",
+					"index" : 2
+				},
+				"script" : "[ 30450221009fbf933b50c170286deb470da86c51bf7a9084a3035e68f7a20cc2eceac1622502203ee3ed41a915ab3c77645aabecdf3de21dacb136b0c701899469cd34bcdc244001 ] [ 027c99068f735e53064682b9ef1f548a00191b5ffb2fd9b9c8f32cde97793a0ed4 ]",
+				"sequence" : 4294967295
+			}
+		],
+		"lock_time" : "0",
+		"outputs" : 
+		[
+			{
+				"address" : "UNfrtAxhJRi83PjTPjV3yNPKnjLYR22Bhx",
+				"asset" : 
+				{
+					"address" : "UNfrtAxhJRi83PjTPjV3yNPKnjLYR22Bhx",
+					"decimal_number" : 0,
+					"description" : "",
+					"is_secondaryissue" : false,
+					"issuer" : "123456@qq.com",
+					"quantity" : 10000,
+					"secondaryissue_threshold" : 0,
+					"symbol" : "BALA",
+					"to_uid" : "123456@qq.com",
+					"type" : "token-issue"
+				},
+				"index" : 0,
+				"locked_height_range" : 0,
+				"script" : "dup hash160 [ 078910a58cea508623e2be9b38beb6e7d576e880 ] equalverify checksig",
+				"value" : 0
+			},
+			{
+				"address" : "UNfrtAxhJRi83PjTPjV3yNPKnjLYR22Bhx",
+				"asset" : 
+				{
+					"address" : "UNfrtAxhJRi83PjTPjV3yNPKnjLYR22Bhx",
+					"cert" : "domain",
+					"owner" : "123456@qq.com",
+					"symbol" : "BALA",
+					"to_uid" : "123456@qq.com",
+					"type" : "token-cert"
+				},
+				"index" : 1,
+				"locked_height_range" : 0,
+				"script" : "dup hash160 [ 078910a58cea508623e2be9b38beb6e7d576e880 ] equalverify checksig",
+				"value" : 0
+			},
+			{
+				"address" : "UNKAn2fsG5CPeP4s9mxTvJKSjmqqdwu3Tq",
+				"asset" : 
+				{
+					"type" : "ucn"
+				},
+				"index" : 2,
+				"locked_height_range" : 0,
+				"script" : "dup hash160 [ 039f445e123efa6e43a55fbb274e631646875a6a ] equalverify checksig",
+				"value" : 800000000000
+			},
+			{
+				"address" : "UNfrtAxhJRi83PjTPjV3yNPKnjLYR22Bhx",
+				"asset" : 
+				{
+					"type" : "ucn"
+				},
+				"index" : 3,
+				"locked_height_range" : 0,
+				"script" : "dup hash160 [ 078910a58cea508623e2be9b38beb6e7d576e880 ] equalverify checksig",
+				"value" : 80999017999200000
+			}
+		],
+		"version" : "4"
+	}
+	```
+	***
 * ### `sendtokento`
     send token to someone.
     * Parameters (named)
