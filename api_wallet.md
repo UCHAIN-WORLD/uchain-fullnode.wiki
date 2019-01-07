@@ -1,3 +1,4 @@
+
 title: wallet api
 ---
 
@@ -235,6 +236,43 @@ title: wallet api
 
 
     ```
+* ### `addaddress`
+    Generate new address for this wallet.
+    
+* JS Parameters
+     ```js
+	   { 
+		   method: 'POST',  
+		   url: 'http://127.0.0.1:8707/rpc/v3',  
+		   headers:   
+		   {  
+		    'Content-Type': 'application/json'   
+		   },  
+		   body: 
+		   { 
+		     "jsonrpc": "3.0",  
+		     "method":"addaddress",
+		     "params":["yang","123456"],
+		      "id": 7   
+		   },  
+		   json: true   
+		};
+     ```
+	 * Response
+    ```json
+	{
+	"id" : 7,
+	"jsonrpc" : "3.0",
+	"result" : 
+	[
+		"UUdyjQe9d5gp8QV4PgTbM6VhewwDUKKx9x"
+	]
+	}
+
+
+
+    ```
+    
 ***
 * ### `validateaddress`
     validate address
