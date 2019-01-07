@@ -48,23 +48,7 @@ title: token
 	```
 ***
 
-* ### `deletetoken`
-    create token
-    * Parameters (named)
-    1. `-s` or `[--symbol]`  The token symbol/name. Global unique. 
 
-    * Parameters (positional)
-    1. `WALLET_NAME` Wallet name.
-    2. `WALLET_AUTH` Wallet password/authorization. 
-    * Example
-	 ```sh
-	 $ uc-cli deletetoken -s bala yang 123456
-	 {
-		"status" : "deleted successfully",
-		"symbol" : "BALA"
-	}
-	```
-***
 
 * ### `registertoken`
     Broadcast the token whole network.
